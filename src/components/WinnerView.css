@@ -1,0 +1,337 @@
+.winner-view {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 40px;
+  text-align: center;
+}
+
+.winner-announcement {
+  margin-bottom: 40px;
+  animation: celebration 1s ease-out;
+}
+
+.winner-title {
+  font-size: 3rem;
+  color: #28a745;
+  margin: 0 0 16px 0;
+  font-weight: 800;
+  text-shadow: 2px 2px 4px rgba(40, 167, 69, 0.3);
+}
+
+.winner-subtitle {
+  font-size: 1.3rem;
+  color: #6c757d;
+  margin: 0;
+}
+
+.winner-card-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.winner-spotlight {
+  position: relative;
+  animation: spotlightGlow 2s ease-in-out infinite alternate;
+}
+
+.winner-spotlight::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  right: -20px;
+  bottom: -20px;
+  background: linear-gradient(45deg, #ffd700, #ffed4a, #ffd700, #ffed4a);
+  border-radius: 20px;
+  z-index: -1;
+  opacity: 0.3;
+  animation: rotate 3s linear infinite;
+}
+
+.winner-info {
+  max-width: 400px;
+  text-align: left;
+}
+
+.winner-info h2 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin: 0 0 16px 0;
+}
+
+.winner-description {
+  font-size: 1.1rem;
+  color: #495057;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.tournament-rankings {
+  background: #f8f9fa;
+  padding: 24px;
+  border-radius: 12px;
+  border-left: 4px solid #ffd700;
+  margin-bottom: 30px;
+}
+
+.tournament-rankings h3 {
+  margin: 0 0 20px 0;
+  color: #2c3e50;
+  font-size: 1.5rem;
+}
+
+.ranking-section {
+  margin-bottom: 24px;
+}
+
+.ranking-section h4 {
+  margin: 0 0 12px 0;
+  color: #495057;
+  font-size: 1.2rem;
+}
+
+.ranking-list {
+  display: grid;
+  gap: 12px;
+}
+
+.ranking-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rank-badge {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.faculty-mini {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.faculty-mini img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e9ecef;
+}
+
+.faculty-name {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.95rem;
+}
+
+.faculty-dept {
+  font-size: 0.8rem;
+  color: #6c757d;
+}
+
+.tournament-summary {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 16px;
+  margin: 40px 0;
+  border: 2px solid #e9ecef;
+}
+
+.tournament-summary h3 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin: 0 0 24px 0;
+}
+
+.summary-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #6c757d;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.battle-history {
+  margin: 40px 0;
+  text-align: left;
+}
+
+.battle-history h3 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin: 0 0 24px 0;
+  text-align: center;
+}
+
+.history-list {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.history-item {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e9ecef;
+  transition: background-color 0.2s ease;
+}
+
+.history-item:last-child {
+  border-bottom: none;
+}
+
+.history-item:hover {
+  background: rgba(0, 123, 255, 0.05);
+}
+
+.battle-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.round-label {
+  background: #007bff;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  min-width: 80px;
+  text-align: center;
+}
+
+.battle-result {
+  color: #495057;
+  font-size: 0.95rem;
+}
+
+.winner-actions {
+  margin-top: 40px;
+}
+
+.restart-button {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+.restart-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4);
+}
+
+@keyframes celebration {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes spotlightGlow {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.02);
+  }
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .winner-view {
+    padding: 16px;
+  }
+
+  .winner-title {
+    font-size: 2.2rem;
+  }
+
+  .winner-card-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .winner-info {
+    text-align: center;
+  }
+
+  .winner-info h2 {
+    font-size: 1.6rem;
+  }
+
+  .summary-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .battle-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

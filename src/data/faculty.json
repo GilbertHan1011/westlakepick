@@ -1,0 +1,2647 @@
+[
+  {
+    "id": 1,
+    "name": "Wen-Jie BIAN,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/wen-jie-bian.png",
+    "researchAreas": [
+      "）睡眠结构随发育改变的环路和分子机制",
+      "）发育过程中睡眠对行为功能（如社交行为）的影响及机制"
+    ],
+    "publications": [
+      "Research contributions by Wen-Jie BIAN,",
+      "Publications in 生物学"
+    ],
+    "email": "bianwenjie@westlake.edu.cn",
+    "bio": "",
+    "website": "https://bianlab.site/",
+    "lab": "睡眠与神经发育实验室",
+    "field": "生物学",
+    "chinese_name": "边文杰博士",
+    "english_name": "Wen-Jie BIAN, Ph.D."
+  },
+  {
+    "id": 2,
+    "name": "Shang Cai,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/shang-cai.jpeg",
+    "researchAreas": [
+      "干细胞与癌症实验室"
+    ],
+    "publications": [
+      "Huiru Bai, Xiaoqin Liu, Meizhen Lin, Yuan Meng, Ruolan Tang, Yajing Guo, Nan Li, Michael F. Clarke & Shang Cai (2024)Progressive senescence programs induce intrinsic vulnerability to aging-related female breast cancer. Nat Commun. 15, 5154 .",
+      "Lei Yuan , Shaofang Xie, Huiru Bai, Xiaoqin Liu, Pei Cai, Jing Lu, Chunhui Wang, Zuobao Lin, Shuying Li, Yajing Guo, Shang Cai*(2023)Reconstruction of dynamic mammary mini gland in vitro for normal physiology and oncogenesis. Nature Methods.20, 2021–2033.",
+      "Aikun Fu,Bingqing Yao,Tingting Dong,Yongyi Chen,Jia Yao,Yu Liu,Hang Li,Huiru Bai,Xiaoqin Liu,Yue Zhang,Chunhui Wang,Yajing Guo,Nan Li,Shang Cai (2022)Tumor-resident intracellular microbiota promotes metastatic colonization in breast cancer.Cell 185 (8), 1356-",
+      "Emerging roles of intratumor microbiota in cancer metastasis.Trends in Cell Biology TICB 1893 No. of Pages 11."
+    ],
+    "email": "caishang@westlake.edu.cn",
+    "bio": "蔡尚（1979-），原籍湖北浠水，干细胞生物学家，西湖大学生命科学学院特聘研究员，博士生导师。1999年考入北京大学生命科学院生物科学专业，2003年获得学士学位。2004－2009年在印第安纳大学生物化学系攻读博士学位，从事细胞分裂过程中纺锤体组装与染色体排列的分子机制的研究。2010-2014年进入斯坦福大学干细胞与再生医学研究所进行博士后研究工作，主要研究成体干细胞及癌症干细胞的自我更新机制及分化途径。 2015-2017年升为助理研究员。",
+    "website": "https://www.cai-lab.com",
+    "lab": "干细胞与癌症实验室",
+    "field": "生物学",
+    "chinese_name": "蔡尚博士",
+    "english_name": "Shang Cai, Ph.D."
+  },
+  {
+    "id": 3,
+    "name": "Longxing Cao,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/longxing-cao.png",
+    "researchAreas": [
+      "蛋白质计算设计实验室"
+    ],
+    "publications": [
+      "Research contributions by Longxing Cao,",
+      "Publications in 生物学"
+    ],
+    "email": "caolongxing@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "蛋白质计算设计实验室",
+    "field": "生物学",
+    "chinese_name": "曹龙兴博士",
+    "english_name": "Longxing Cao, Ph.D."
+  },
+  {
+    "id": 4,
+    "name": "Pengbo Cao,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/pengbo-cao.jpeg",
+    "researchAreas": [
+      "细菌致病机制与细胞间通讯实验室"
+    ],
+    "publications": [
+      "Research contributions by Pengbo Cao,",
+      "Publications in 生物学"
+    ],
+    "email": "caopengbo@westlake.edu.cn",
+    "bio": "",
+    "website": "https://www.thepclab.org/",
+    "lab": "细菌致病机制与细胞间通讯实验室",
+    "field": "生物学",
+    "chinese_name": "曹蓬勃博士",
+    "english_name": "Pengbo Cao, Ph.D."
+  },
+  {
+    "id": 5,
+    "name": "Ji-Jie Chai,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/ji-jie-chai.png",
+    "researchAreas": [
+      "植物免疫信号传导实验室"
+    ],
+    "publications": [
+      "Research contributions by Ji-Jie Chai,",
+      "Publications in 生物学"
+    ],
+    "email": "chaijijie@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "植物免疫信号传导实验室",
+    "field": "生物学",
+    "chinese_name": "柴继杰博士",
+    "english_name": "Ji-Jie Chai, Ph.D."
+  },
+  {
+    "id": 6,
+    "name": "Xing Chang,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/xing-chang.jpeg",
+    "researchAreas": [
+      "免疫调节与疾病实验室"
+    ],
+    "publications": [
+      "RNA that post-transcriptionally up-regulates IL-4 production in T helper cells.Journal of Biological Chemistry2018 RA",
+      "Juanjuan Yuan, Yunqing Ma, Tao Huang, Yuanzheng Peng, Yanhao Chen, Jia Li, Qiurong Ding, Xiaofang Sun, Bin Li, Yan Song andXing Chang* Genetic modulation of RNA splicing with a CRISPR-guided cytidine deaminase.Molecular Cell, 2018 72(2), 380-394",
+      "interacts with the RNA-binding protein hnRNPLL and thereby regulates immunoglobulin secretion in plasma cells.Journal of Biological Chemistry. 2017 Jul 21;292(29):12285-12295",
+      "Yanhong Li, Jiayuan Zhang, Di Zhang, Xiaowu Hong, Yu Tao, Songcun Wang,Yuanyuan Xu,Hailan Piao, Weijie Yin, Min Yu, Ying Zhang, Qiang Fu,Dajin Li,Xing Chang*, Meirong Du*.Tim-3 signaling in peripheral NK cells promotes maternal-fetal immune tolerance and alleviates pregnancy loss.Science Signaling. 2017:4323"
+    ],
+    "email": "changxing@westlake.edu.cn",
+    "bio": "2001和2006年分别在北京大学和俄亥俄州立大学获学士和博士学位；2007至2011年在耶鲁大学从事博士后研究；2011至2013年在拉霍亚免疫和感染研究所担任研究科学家。2013年至2018年,在中国科学院上海生命科学研究院健康科学研究所，任研究员和独立课题负责人(principal investigator)。2018年12月加入西湖大学。近年来在Immunity、Nature Methods、Molecular Cell、elife、J Exp Med、Science Signaling上发表学术论文40余篇。",
+    "website": "",
+    "lab": "免疫调节与疾病实验室",
+    "field": "生物学",
+    "chinese_name": "常兴博士",
+    "english_name": "Xing Chang, Ph.D."
+  },
+  {
+    "id": 7,
+    "name": "Xiangjun Chen,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/xiangjun-chen.jpeg",
+    "researchAreas": [
+      "年加入西湖大学应急医学研究中心、生命科学学院，任研究员、博士生导师",
+      "）淋巴细胞如何利用环境感知受体感知组织微环境变化并启动分化程序",
+      "）组织微环境中的代谢物及淋巴细胞中的代谢酶对其在炎症消退及组织修复中的作用及机制",
+      "）组织微环境中淋巴细胞与邻近细胞的细胞通讯对它们在炎症反应及组织修复中的作用"
+    ],
+    "publications": [
+      "Research contributions by Xiangjun Chen,",
+      "Publications in 生物学"
+    ],
+    "email": "chenxiangjun@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "感染与黏膜免疫实验室",
+    "field": "生物学",
+    "chinese_name": "陈相军博士",
+    "english_name": "Xiangjun Chen, Ph.D."
+  },
+  {
+    "id": 8,
+    "name": "Zibo Chen,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/zibo-chen.png",
+    "researchAreas": [
+      "生物编程实验室"
+    ],
+    "publications": [
+      "Research contributions by Zibo Chen,",
+      "Publications in 生物学"
+    ],
+    "email": "zibochen@westlake.edu.cn",
+    "bio": "",
+    "website": "https://chenlab.org/",
+    "lab": "生物编程实验室",
+    "field": "生物学",
+    "chinese_name": "陈子博博士",
+    "english_name": "Zibo Chen, Ph.D."
+  },
+  {
+    "id": 9,
+    "name": "Saifeng CHENG",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/saifeng-cheng.png",
+    "researchAreas": [
+      "甲基化调控细胞命运决定的作用机制",
+      "EMBO Long-Term Fellowship",
+      "年入职西湖大学生命科学学院，任特聘研究员、博士生导师"
+    ],
+    "publications": [
+      "Research contributions by Saifeng CHENG",
+      "Publications in 生物学"
+    ],
+    "email": "chengsaifeng@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "发育与表观遗传调控实验室",
+    "field": "生物学",
+    "chinese_name": "程赛凤博士",
+    "english_name": "Saifeng CHENG Ph.D."
+  },
+  {
+    "id": 10,
+    "name": "Jianjun Cheng,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/jianjun-cheng.jpeg",
+    "researchAreas": [
+      "https://engineering.westlake.edu.cn/Recuitment/202311/t20231106_35051.shtml",
+      "https://engineering.westlake.edu.cn/Recuitment/202301/t20230103_24927.shtml"
+    ],
+    "publications": [
+      "Research contributions by Jianjun Cheng,",
+      "Publications in 材料科学与工程"
+    ],
+    "email": "chengjianjun@westlake.edu.cn",
+    "bio": "",
+    "website": "https://cheng.lab.westlake.edu.cn/",
+    "lab": "高分子化学与生物材料实验室",
+    "field": "材料科学与工程",
+    "chinese_name": "程建军博士",
+    "english_name": "Jianjun Cheng, Ph.D."
+  },
+  {
+    "id": 11,
+    "name": "Xiaoyun Dai,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/xiaoyun-dai.png",
+    "researchAreas": [
+      "高通量筛选平台寻找新的免疫治疗靶点",
+      "Nature Biotechnology",
+      "Nature Methods, Molecular Cell, Cell",
+      "Nature Immunology"
+    ],
+    "publications": [
+      "Research contributions by Xiaoyun Dai,",
+      "Publications in 生物学"
+    ],
+    "email": "daixiaoyun@westlake.edu.cn",
+    "bio": "",
+    "website": "http://daixiaoyun.lab.westlake.edu.cn/",
+    "lab": "细胞基因编辑和细胞治疗实验室",
+    "field": "生物学",
+    "chinese_name": "代晓云博士",
+    "english_name": "Xiaoyun Dai, Ph.D."
+  },
+  {
+    "id": 12,
+    "name": "Bobo Dang, Ph. D.",
+    "title": "Professor",
+    "department": "School of Science",
+    "photo": "/images/faculty/bobo-dang-ph.-d..jpeg",
+    "researchAreas": [
+      "另一方面针对靶点蛋白，开发多肽、蛋白类大分子药物。"
+    ],
+    "publications": [
+      "W. Bi, # K. Tang, # G. Chen,# Y. Xie, N. F. Polizzi, W. F. DeGrado, S. Yuan,* B. Dang* An enhanced broad-spectrum peptide inhibits Omicron variants in vivo. Cell Reports Medicine, 2024, 5, 101418.",
+      "M. Li,# Z. Ye,# K. Tang,# L, Guo,# W. Bi, Y. Zhang, Y. Tang, G. Rong, M. Sawan, X. Yin, R. Sun, S. Yuan,* B. Dang*. Enhanced Trimeric ACE2 Exhibits Potent Prophylactic and Therapeutic Efficacy against the SARS-CoV-2 Delta and Omicron Variants In Vivo. Cell Research, 2022, 32, 589-592.",
+      "L. Guo,# W. Bi,# X. Wang,# W. Xu,# R. Yan,# Y. Zhang,# K. Zhao, Y. Li, M. Zhang, X. Cai, S. Jiang, Y. Xie, Q. Zhou*, L. Lu*, B. Dang*. Engineered trimeric ACE2 binds viral spike protein and locks it in “Three-up” conformation to potently inhibit SARS-CoV-2 infection. Cell Research, 2021, 31, 98–100.",
+      "B. Dang*, M. Mravic, B. Mensa, H. Hu, N. Schimidt, W. F. DeGrado*. SNAC-tag for sequence-specific chemical protein cleavage. Nature Methods, 2019, 16, 319–322."
+    ],
+    "email": "dangbobo@westlake.edu.cn",
+    "bio": "党波波，陕西宝鸡人。2010年毕业于南京大学，取得理学学士学位。2015年获得芝加哥大学博士学位，期间运用蛋白质化学合成技术研究离子通道配体蛋白。2015-2019年在加州大学旧金山分校从事博士后研究，运用蛋白质设计、生物展示技术开发新型蛋白结构，发展前沿蛋白研究技术。党博士于2019年全职加入西湖大学任研究员。",
+    "website": "https://www.dang-lab.com/",
+    "lab": "蛋白质工程与药物开发实验室",
+    "field": "生物学",
+    "chinese_name": "党波波博士",
+    "english_name": "Bobo Dang, Ph. D."
+  },
+  {
+    "id": 13,
+    "name": "Yanmei Dou,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/yanmei-dou.png",
+    "researchAreas": [
+      "加入西湖大学生命科学学院，担任研究员，博士生导师"
+    ],
+    "publications": [
+      "Research contributions by Yanmei Dou,",
+      "Publications in 生物学"
+    ],
+    "email": "douyanmei@westlake.edu.cn",
+    "bio": "",
+    "website": "https://douymlab.github.io",
+    "lab": "人类基因组学和计算生物学实验室",
+    "field": "生物学",
+    "chinese_name": "窦岩梅博士",
+    "english_name": "Yanmei Dou, Ph.D."
+  },
+  {
+    "id": 14,
+    "name": "Rui FANG,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/rui-fang.png",
+    "researchAreas": [
+      "蛋白质聚集与降解实验室"
+    ],
+    "publications": [
+      "Research contributions by Rui FANG,",
+      "Publications in 生物学"
+    ],
+    "email": "fangrui@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "蛋白质聚集与降解实验室",
+    "field": "生物学",
+    "chinese_name": "方睿博士",
+    "english_name": "Rui FANG, Ph.D."
+  },
+  {
+    "id": 15,
+    "name": "Xiang-Dong Fu,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/xiang-dong-fu.png",
+    "researchAreas": [
+      "RNA生物学与再生医学实验室"
+    ],
+    "publications": [
+      "Research contributions by Xiang-Dong Fu,",
+      "Publications in 生物学"
+    ],
+    "email": "fuxiangdong@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "RNA生物学与再生医学实验室",
+    "field": "生物学",
+    "chinese_name": "付向东博士",
+    "english_name": "Xiang-Dong Fu, Ph.D."
+  },
+  {
+    "id": 16,
+    "name": "Zhaoqianqi Feng,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/zhaoqianqi-feng.jpeg",
+    "researchAreas": [
+      "生物材料与免疫工程实验室"
+    ],
+    "publications": [
+      "Research contributions by Zhaoqianqi Feng,",
+      "Publications in 材料科学与工程"
+    ],
+    "email": "fengzhaoqianqi@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "生物材料与免疫工程实验室",
+    "field": "材料科学与工程",
+    "chinese_name": "冯赵骞琦博士",
+    "english_name": "Zhaoqianqi Feng, Ph.D."
+  },
+  {
+    "id": 17,
+    "name": "Kunliang Guan",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/kunliang-guan.png",
+    "researchAreas": [
+      "分子细胞生物学实验室"
+    ],
+    "publications": [
+      "Research contributions by Kunliang Guan",
+      "Publications in 生物学"
+    ],
+    "email": "guankunliang@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "分子细胞生物学实验室",
+    "field": "生物学",
+    "chinese_name": "管坤良博士",
+    "english_name": "Kunliang Guan Ph.D."
+  },
+  {
+    "id": 18,
+    "name": "Xiaofei Gao, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xiaofei-gao-ph.-d..jpeg",
+    "researchAreas": [
+      "实验室的研究兴趣是探索细胞因子与环境因素如何协同作用并决定干细胞细胞命运的分子机制",
+      "在环境与细胞内信号共同作用下，干细胞会做出相应的决定：自我更新与分化",
+      "正确的决定对于人体器官发育以及体内组织平衡至关重要",
+      "以遗传学，细胞生物学，生物化学以及生物信息学为基础，系统性的分析了干细胞是如何整合各类信息并做出自我更新与分化的决定"
+    ],
+    "publications": [
+      "Gao X, Lee H-Y, Li W, Platt RJ, Barrasa MI, Ma Q, Elmes RR, Rosenfeld MG, Lodish HF: Thyroid hormone receptor beta and NCOA4 regulate terminal erythrocyte differentiation. Proceedings of the National Academy of Sciences 2017.",
+      "Gao X, Lee H-Y, da Rocha EL, Zhang C, Lu Y-F, Li D, Feng Y, Ezike J, Elmes RR, Barrasa MI et al: TGF-β inhibitors stimulate red blood cell production by enhancing self-renewal of BFU-E erythroid progenitors. Blood 2016, 128(23):2637-2641.",
+      "ubiquitination to reduce host type I interferon production. Journal of Biological Chemistry 2016, 291:jbc.M116.738278.",
+      "Lee H-Y, Gao X, Barrasa MI, Li H, Elmes RR, Peters LL, Lodish HF: PPAR-α and glucocorticoid receptor synergize to promote erythroid progenitor self-renewal. Nature 2015, 522(7557):474-477."
+    ],
+    "email": "gaoxiaofei@westlake.edu.cn",
+    "bio": "高晓飞 (1981-), 江苏南京人， 2003年与2005年分别在南京农业大学获得本科与硕士学位；2012年获得美国堪萨斯大学医学院获得博士学位；2012年至2017年在美国Whitehead Institute 与麻省理工学院从事博士后研究工作。",
+    "website": "https://gaolab.westlake.edu.cn/",
+    "lab": "细胞药物和递送技术实验室",
+    "field": "生物学",
+    "chinese_name": "高晓飞博士",
+    "english_name": "Xiaofei Gao, Ph. D."
+  },
+  {
+    "id": 19,
+    "name": "Hanqing Guo,",
+    "title": "Professor",
+    "department": "School of Science",
+    "photo": "/images/faculty/hanqing-guo.png",
+    "researchAreas": [
+      "从分子和细胞层面探究胚胎发育过程中的双侧不对称现象"
+    ],
+    "publications": [
+      "Research contributions by Hanqing Guo,",
+      "Publications in 生物学"
+    ],
+    "email": "guohanqing12@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "胚胎发育与细胞生物学实验室",
+    "field": "生物学",
+    "chinese_name": "郭瀚卿博士",
+    "english_name": "Hanqing Guo, Ph.D."
+  },
+  {
+    "id": 20,
+    "name": "Tiannan Guo, Ph. D.",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/tiannan-guo-ph.-d..jpeg",
+    "researchAreas": [
+      "蛋白质组复杂科学实验室"
+    ],
+    "publications": [
+      "Research contributions by Tiannan Guo, Ph. D.",
+      "Publications in 生物学"
+    ],
+    "email": "guotiannan@westlake.edu.cn",
+    "bio": "郭天南，西湖大学医学院、生命科学学院长聘副教授，西湖实验室智能蛋白质组中心主任，西湖大学未来产业研究中心兼聘研究员，国家高层次人才专家。毕业于华中科技大学同济医学院临床医学七年制，武汉大学生物科学双学位，新加坡南洋理工大学博士，瑞士苏黎世联邦理工大学博士后。长期从事蛋白质组学相关研究，联合人工智能，解析生物过程的原理，助力疾病诊疗。更多信息请看guomics.com。",
+    "website": "http://www.guomics.com",
+    "lab": "蛋白质组复杂科学实验室",
+    "field": "生物学",
+    "chinese_name": "郭天南博士",
+    "english_name": "Tiannan Guo, Ph. D."
+  },
+  {
+    "id": 21,
+    "name": "Danyang He, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/danyang-he-ph.-d..png",
+    "researchAreas": [
+      "我们前期研究成果揭示了神经系统发育以及相关精神疾病发生与发展过程中的关键内在遗传机制与外界免疫微环境",
+      "我们系统性地研究了中枢神经系统中少突状胶质细胞分化和再生的分子机制，发现并阐明了多个表观遗传介导的调控模块在中枢神经系统发育中的重要作用，证明了胞内信号网络的改变可以影响神经细胞的发育轨迹和功能",
+      "通过整合单细胞转录组学、遗传学和系统生物学的研究方法，我们揭示了多个可以调节小胶质细胞介导的突触重塑和脑内稳态的重要功能基因模块，阐释了多个自闭症（ASD）风险基因在小胶质细胞中的作用，直接证明了小胶质细胞功能障碍会导致神经发育缺陷与精神疾病的发生",
+      "因此，免疫信号通过调节神经元突触的发育和成熟来影响神经环路的功能"
+    ],
+    "publications": [
+      "Weng Q*, Wang J*, Wang J*, He D*, Cheng Z, Zhang F, Verma R, Xu L, Dong X, Liao Y, He X, Potter A, Zhang L, Zhao C, Xin M, Zhou Q, Aronow BJ, Blackshear PJ, Rich JN, He Q, Zhou W, Suvà ML, Waclaw RR, Potter SS, Yu G, Lu QR. Single-Cell Transcriptomics Uncovers Glial Progenitor Diversity and Cell Fate Determinants during Development and Gliomagenesis. Cell Stem Cell. 2019 May 2;24(5):707-723.e",
+      "He D, Meyer B, Lu QR (2017). Isolation and Culture of Oligodendrocyte Precursor Cells from Prenatal and Postnatal Rodent Brain.Stem Cell Technologies in Neuroscience, pp 95-"
+    ],
+    "email": "hedanyang@westlake.edu.cn",
+    "bio": "何丹阳（1989-），2011年毕业于清华大学生命科学学院，获得理学学士学位。2016年毕业于美国西南医学中心并获得博士学位，期间运用系统生物学研究手段解析中枢神经系统发育的分子机制。2017-2019年在哈佛医学院/布瑞根妇女医院从事博士后研究工作, 研究方向为天然免疫系统在神经发育和疾病中的作用。何丹阳博士于2020年全职加入西湖大学，任特聘研究员、西湖大学陈滟生命科学助理教授。",
+    "website": "https://neuim.lab.westlake.edu.cn",
+    "lab": "神经免疫学实验室",
+    "field": "生物学",
+    "chinese_name": "何丹阳博士",
+    "english_name": "Danyang He, Ph. D."
+  },
+  {
+    "id": 22,
+    "name": "Lingjuan He,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/lingjuan-he.png",
+    "researchAreas": [
+      "遗传谱系示踪与组织再生实验室"
+    ],
+    "publications": [
+      "Research contributions by Lingjuan He,",
+      "Publications in 生物学"
+    ],
+    "email": "helingjuan@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "遗传谱系示踪与组织再生实验室",
+    "field": "生物学",
+    "chinese_name": "何灵娟博士",
+    "english_name": "Lingjuan He, Ph.D."
+  },
+  {
+    "id": 23,
+    "name": "Qi Hu, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/qi-hu-ph.-d..jpeg",
+    "researchAreas": [
+      "本课题组致力于运用生物学和化学手段研究细胞内信号转导的分子机制，并在此基础上开发有针对性的小分子工具和药物",
+      "目前课题组的研究主要围绕以下两个方向展开：",
+      "1. 脂化修饰和脂代谢分子机理研究",
+      "研究参与脂化修饰的酶的结构、功能及调控机制，探索脂化修饰对细胞内蛋白质定位和功能的影响，在此基础上设计小分子工具用以研究脂化修饰的功能，并开发与疾病相关的脂化修饰酶的选择性调节剂"
+    ],
+    "publications": [
+      "Zhou, F.#, Zhang, Y.#, Zhu, Y., Zhou, Q., Shi, Y., Hu, Q.* (2024). Filament structures unveil the dynamic organization of human acetyl-CoA carboxylase. Science Advances, 10, eado",
+      "Sun, Y., Zhou, R., Hu, J., Feng, S., Hu, Q.* (2024). Reversible control of kinase signaling through chemical-induced dephosphorylation. Communications Biology, 7(1), 1073.",
+      "Zhang, L.#, Xie, X.#, Luo, H., Yu, H., Huang, J., Shi, P. Y.* & Hu, Q.* (2024). Resistance mechanisms of SARS-CoV-2 3CLpro to the non-covalent inhibitor WU-",
+      "Yang, A.#, Liu, S.#, Zhang, Y.#, Chen, J., Fan, Y., Wang, F., Zou, Y., Feng, S., Wu, J.* & Hu, Q.* (2024). Regulation of RAS palmitoyltransferases by accessory proteins and palmitoylation. Nature Structural & Molecular Biology, 1-"
+    ],
+    "email": "huqi@westlake.edu.cn",
+    "bio": "2002至2008年就读于北京大学医学部药学院，先后获得药学学士和药物化学硕士学位；2014年毕业于清华大学生命学院，获生物学博士学位；2015至2019年在加州大学旧金山分校进行博士后研究，得到Damon Runyon癌症研究基金会博士后奖学金支持。于2019年5月加入西湖大学任特聘研究员。",
+    "website": "",
+    "lab": "化学生物学实验室",
+    "field": "生物学",
+    "chinese_name": "胡奇博士",
+    "english_name": "Qi Hu, Ph. D."
+  },
+  {
+    "id": 24,
+    "name": "Jing Huang, Ph. D.",
+    "title": "Professor",
+    "department": "School of Science",
+    "photo": "/images/faculty/jing-huang-ph.-d..jpeg",
+    "researchAreas": [
+      "1. Francois A. Thelot, Wenyi Zhang, KangKang Song, Chen Xu, Jing Huang, and Maofu Liao*, Distinct Allosteric Mechanisms of First-generation MsbA Inhibitors, Science, 374, 580 (2021)",
+      "2. Zhijun Pan, Jing Huang*, and Wei Zhuang*, Protein-Ligand Binding Molecular Details Revealed by Terahertz Optical Kerr Spectroscopy: A Simulation Study, JACS Au, 1, 1788 (2021)",
+      "3. You Xu and Jing Huang*, Validating the CHARMM36m Protein Force Field with LJ-PME Reveals Altered Hydrogen Bonding Dynamics under Elevated Pressures, Commun. Chem., 4, 99 (2021)",
+      "4. Jian Zhu and Jing Huang*, Methylguanidinium at the Air/Water Interface: A Simulation Study with the Drude Polarizable Force Field, J. Phys. Chem. B, 125, 393 (2021)"
+    ],
+    "publications": [
+      "Francois A. Thelot, Wenyi Zhang, KangKang Song, Chen Xu, Jing Huang, and Maofu Liao*, Distinct Allosteric Mechanisms of First-generation MsbA Inhibitors, Science, 374, 580 (2021)",
+      "Zhijun Pan, Jing Huang*, and Wei Zhuang*, Protein-Ligand Binding Molecular Details Revealed by Terahertz Optical Kerr Spectroscopy: A Simulation Study, JACS Au, 1, 1788 (2021)",
+      "You Xu and Jing Huang*, Validating the CHARMM36m Protein Force Field with LJ-PME Reveals Altered Hydrogen Bonding Dynamics under Elevated Pressures, Commun. Chem., 4, 99 (2021)",
+      "Jian Zhu and Jing Huang*, Methylguanidinium at the Air/Water Interface: A Simulation Study with the Drude Polarizable Force Field, J. Phys. Chem. B, 125, 393 (2021)"
+    ],
+    "email": "huangjing@westlake.edu.cn",
+    "bio": "黄晶，1984年生，江西南昌人。清华大学物理系本科(2005)硕士(2007)，瑞士巴塞尔大学化学系博士(2011)，美国马里兰大学药学院(2012-2017)和国立卫生研究院计算生物学实验室(2015-2017)博士后。2017年11月加入西湖大学生命科学学院，组建和领导计算生物物理与药物设计实验室。",
+    "website": "http://www.compbiophysics.org",
+    "lab": "计算生物物理与药物设计实验室",
+    "field": "生物学",
+    "chinese_name": "黄晶博士",
+    "english_name": "Jing Huang, Ph. D."
+  },
+  {
+    "id": 25,
+    "name": "Jie-Min Jia, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/jie-min-jia-ph.-d..jpeg",
+    "researchAreas": [
+      "主要运用生物化学、细胞生物学和活体成像技术研究神经元突触–神经元之间相互交流的重要细胞突起结构和中风条件下脑血管的损伤和再生过程。在神经网络稳态平衡研究领域发现了脑起源神经营养因子依赖的蛋白质泛素化降解突触蛋白是神经网络所拥有的一种平衡过渡兴奋或者过渡抑制的重要分子机制，提供了进一步了解大脑在一定的刺激下如何建立对应的内部稳态提供重要的机制",
+      "在精神分裂症的生物学基础研究领域里，阐述了精神分裂症高度易感基因通过延迟突触的发育和成熟并且增加突触的动态变化和不稳定性，从而导致神经环路连接的不稳定和短暂工作记忆能力的受损，为精神分裂症研究提供了重要的突触病理机制"
+    ],
+    "publications": [
+      "Zhang D, Ruan J, Peng S, Li J, Hu X, Zhang Y, Zhang T, Ge Y, Zhu Z, Xiao X, ZhuY, Li X, Li T, Zhou L, Gao Q, Zheng G, Zhao B, Li X, Zhu Y, Wu J, Li W, Zhao J, Ge WP, Xu T, Jia JM* (2024). Synaptic-like transmission between neural axons and arteriolar smooth muscle cells drives cerebral neurovascular coupling. Nature Neuroscience 27, 232–",
+      "Lan Y#, Zhang X#, Liu S, Guo C, Jin Y, Li H, Wang L, Zhao J, Hao Y, Li Z, Liu Z, Ginhoux F, Xie Q, Xu H, Jia JM*, He D* (2024). Fate mapping of Spp1 expression reveals age-dependent plasticity of disease-associated microglia-like cells after brain injury. Immunity 13;57(2):349-",
+      "Li J*,#, Zhang Y#, Zhang D, Wang W, Xie H, Ruan J , Jin Y , Li T, Li X, Zhao B, Zhang X, Lin J, Shi HJ, Jia JM* (2024). Ca2+ oscillation in vascular smooth muscle cells control myogenic spontaneous vasomotion and counteract post-ischemic no-reflow. Communications Biology 7,",
+      "Li X#, Zhou L#, Zhang X, Jin Y, Zhao B, Zhang D, Xi C, Ruan J, Zhu Z, Jia JM* (2022). Proteins secreted by brain arteriolar smooth muscle cells are instructive for neural development. Molecular Brain 15(1):"
+    ],
+    "email": "jiajiemin@westlake.edu.cn",
+    "bio": "贾洁敏（1979- ）， 浙江温州人，神经生物学科研工作者。2002年毕业于浙江师范大学，获得学士学位；2009年获得中国科学院上海神经科学研究所神经生物学博士学位，随后在美国国立卫生研究院从事博士后研究；2014年至今，作为德克萨斯州立大学西南医学中心助理讲师从事卒中过程中脑血管病变的研究。2017年暑假全职回到西湖高等研究院（西湖大学前身）基础医学研究所，继续从事脑内血管神经研究。",
+    "website": "",
+    "lab": "中枢神经血管生物学实验室",
+    "field": "生物学",
+    "chinese_name": "贾洁敏博士",
+    "english_name": "Jie-Min Jia, Ph. D."
+  },
+  {
+    "id": 26,
+    "name": "Min Jiang， Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/min-jiang-ph.-d..jpeg",
+    "researchAreas": [
+      "1）mtDNA基因表达调控分子机制：旨在挖掘更多参与mtDNA基因表达的调控蛋白，进一步探索线粒体如何响应细胞能量需求而调节mtDNA的基因表达",
+      "2）mtDNA突变导致的线粒体疾病的分子机制研究：通过利用小鼠及细胞模型模拟人类线粒体疾病，希望未来为这类患者提供诊疗方案",
+      "3）mtDNA在母系遗传过程中的筛选机制：我们将挖掘更深层次的mtDNA母系遗传规律，探寻纯化选择发生的分子机制，为临床优生优育提供指导"
+    ],
+    "publications": [
+      "L. Zhang#, Z. Xu#, J. Jing#, G. Chai#, G. Xie, Y. Ru, Q. Lv, X. Zuo, Q. Zhang, J. Chen, H. Jin, N. Liu, M. Kong, B. Shen, M. Liu, L. Jiang, X. Wang, Y. Zhang*, M. Jiang*, Age-dependent accumulation of mitochondrial tRNA mutations in mouse kidneys linked to mitochondrial kidney diseases. Nat. Aging, 1–23 (2025).",
+      "Y. Ru#, X. Deng#, J. Chen#, L. Zhang#, Z. Xu, Q. Lv, S. Long, Z. Huang, M. Kong, J. Guo, M. Jiang*, Maternal age enhances purifying selection on pathogenic mutations in complex I genes of mammalian mtDNA. Nat. Aging, 1–20 (2024).",
+      "S. Long#, Y. Zheng#, X. Deng, J. Guo, Z. Xu, K. Scharffetter-Kochanek, Y. Dou*, M. Jiang*, Maintaining mitochondrial DNA copy number mitigates ROS-induced oocyte decline and female reproductive aging. Commun. Biol. 7, 1229 (2024).",
+      "M. Jiang#, X. Xie#, X. Zhu#, S. Jiang, D. Milenkovic, J. Misic, Y. Shi, N. Tandukar, X. Li, I. Atanassov, L. Jenninger, E. Hoberg, S. Albarran-Gutierrez, Z. Szilagyi, B. Macao, S. J. Siira, V. Carelli, J. D. Griffith, C. M. Gustafsson, T. J. Nicholls, A. Filipovska, N.-G. Larsson*, M. Falkenberg*, The mitochondrial single-stranded DNA binding protein is essential for initiation of mtDNA replication. Sci Adv. 7, eabf8631 (2021)."
+    ],
+    "email": "jiangmin@westlake.edu.cn",
+    "bio": "蒋敏博士于2009年毕业于南京医科大学，获医学学士学位；2014年于南京医科大学生殖医学国家重点实验室获得博士学位，研究方向为配子发生；2014年至2019年在德国马克斯·普朗克衰老研究所Nils-Göran Larsson课题组从事博士后研究，聚焦线粒体基因组表达调控的分子机制；2019年至今，任西湖大学生命科学学院/西湖实验室特聘研究员，主要从事线粒体基因组突变引发的线粒体疾病的分子机制及其母系遗传特性的研究。",
+    "website": "",
+    "lab": "线粒体生理学实验室",
+    "field": "生物学",
+    "chinese_name": "蒋敏博士",
+    "english_name": "Min Jiang， Ph. D."
+  },
+  {
+    "id": 27,
+    "name": "Xin JIN,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xin-jin.png",
+    "researchAreas": [
+      "癌症是人类长期共同面对的医疗难题。癌源于人体自身细胞的无限增殖。这些不受控的增生细胞可能侵入正常组织，并随淋巴或血液系统进行扩散，转移到身体各个器官。在癌症发展晚期，转移的癌细胞在多个器官建立病灶，很难通过手术根除",
+      "现有的系统疗法包括化疗、靶向治疗及免疫治疗亦无法完全遏制癌细胞的生长。因而百分之九十的癌症患者死于癌症转移。转移是癌症的核心特征之一，也是最致命的特征。",
+      "本实验室致力于建立一个新世代的癌症研究体系，通过多种高通量技术突破动物模型的规模瓶颈，有效的建立大规模人源肿瘤转移和相应药物测试模型，实现晚期癌症的系统性机制研究",
+      "灵活运用深度测序，基因编辑，单细胞组学，功能基因组学，空间基因组学等新型实验方法，来追踪转移癌症在时间和空间的进化"
+    ],
+    "publications": [
+      "Jin X*, Demere Z, Nair K, Ali A, Ferraro GB, Natoli T, Deik A, Petronio L, Tang AA, Zhu C, Wang L, Rosenberg D, Mangena V, Roth J, Chung K, Jain RK, Clish CB, Vander Heiden MG, Golub TR*. A metastasis map of human cancer cell lines. Nature. 588:331-336, 2020 (*Corresponding author).",
+      "Chen Q, Boire A, Jin X, Valiente M, Er MM, Lopez-Soto A, Jacob L, Patwa R, Shah H, Xu K, Cross JR, Massagué J. Carcinoma-astrocyte gap junctions promote brain metastasis by cGAMP transfer. Nature. 533:493-498, 2016.",
+      "Malladi S, Macalinao DG, Jin X, He L, Basnet H, Zou Y, de Stanchina E, Massagué J. Metastatic Latency and Immune Evasion through Autocrine Inhibition of WNT. Cell. 165:45-60, 2016.",
+      "Valiente M, Obenauf AC, Jin X, Chen Q, Zhang XH, Lee DJ, Chaft JE, Kris MG, Huse JT, Brogi E, Massagué J. Serpins promote cancer cell survival and vascular co-option in brain metastasis. Cell. 156:1002-16, 2014."
+    ],
+    "email": "jinxin@westlake.edu.cn",
+    "bio": "金鑫博士本科就读于北京大学，获生命科学和统计学双学士学位。博士就读于康奈尔大学威尔医学院及斯隆凯特琳研究所，导师为美国国家科学院、医学院、艺术与科学院三院院士Joan Massagué教授。在麻省理工-哈佛大学博德研究所从事博士后研究，合作导师为现任所长Todd Golub教授。随后在博德研究所担任资深科学家，创建MIDAS科研组，与著名生物科技公司Calico Life Sciences等合作进行癌症药物靶点研发。金博士是癌症转移图谱（Metastasis Map）的发明人，曾获得Susan G. Komen学者奖，Broad Next10奖，Broad Shark Tank奖，美国癌症研究",
+    "website": "https://xjinlab.org",
+    "lab": "次世代癌症研究实验室",
+    "field": "生物学",
+    "chinese_name": "金鑫博士",
+    "english_name": "Xin JIN, Ph.D."
+  },
+  {
+    "id": 28,
+    "name": "Zhejian Ji,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/zhejian-ji.png",
+    "researchAreas": [
+      "蛋白质机器实验室"
+    ],
+    "publications": [
+      "Research contributions by Zhejian Ji,",
+      "Publications in 生物学"
+    ],
+    "email": "jizhejian[at]westlake.edu.cn",
+    "bio": "",
+    "website": "https://jzj.lab.westlake.edu.cn",
+    "lab": "蛋白质机器实验室",
+    "field": "生物学",
+    "chinese_name": "季哲剑博士",
+    "english_name": "Zhejian Ji, Ph.D."
+  },
+  {
+    "id": 29,
+    "name": "Feng Ju,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/feng-ju.jpeg",
+    "researchAreas": [
+      "环境微生物组学研究环境中全部微生物及其遗传信息，其方法学基础与理论拓展应用是国际研究前沿和热点，关键科学问题包括（但不限于）：1）如何全面高效定量识别微生物群落? 2）群落如何构建并决定功能? 3）功能如何精准设计与靶向调控？西湖大学EMBLab开展环境工程学与微生物学交叉学科研究，研究兴趣包括：1）环境工程微生物组与合成生物学",
+      "2）抗生素耐药组及病原组监测与风险阻控",
+      "3）新污染物降解转化与环境健康效应",
+      "4）宏基因组学与微生物组学。"
+    ],
+    "publications": [
+      "Linking microbial community, environmental variables and methanogenesis in anaerobic biogas digesters of chemically enhanced primary treatment sludge. Environmental Science & Technology. 51 (7), 3982-3992 (厌氧消化产甲烷微生物组群落构建机制与效能关联)",
+      "Experimental design and bioinformatics analysis for the application of metagenomics in environmental sciences and biotechnology. Environmental Science & Technology. 49(21), 12628-1264 (环境科学与生物技术领域宏基因组学主题综述)",
+      "Bacterial assembly and temporal dynamics in activated sludge of a full-scale municipal wastewater treatment plant. The ISME Journal. 9: 683-695 (揭示了城市污水处理厂活性污泥工艺细菌群落构建与时间动态机制)"
+    ],
+    "email": "jufeng@westlake.edu.cn",
+    "bio": "鞠峰， 湖北武汉人，特聘研究员，博士生导师。2008 年和 2011 年分别获得江汉大学和华南理工大学环境工程学士与硕士学位，2015 年获得香港大学工学博士学位。2015-2018年在瑞士联邦水科学和技术研究所（EAWAG）从事博士后研究。2018 年 9 月加入西湖大学，成立“环境微生物组与生物技术实验室”（EMBLab: www.ju-emblab.com），从事环境生物技术、微生物组学、合成生物学前沿交叉研究，曾获中国生态学学会“水云天微生物生态青年科技创新奖-特等奖”（2018）、香港科学会工程领域“青年科学家奖”（2016）、香港大学“杰出研究型研究生奖”（2015）等。目前，担任",
+    "website": "http://www.ju-emblab.com/",
+    "lab": "环境微生物组与生物技术实验室",
+    "field": "环境科学与工程",
+    "chinese_name": "鞠峰博士",
+    "english_name": "Feng Ju, Ph.D."
+  },
+  {
+    "id": 30,
+    "name": "Zhiqiang Ku,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/zhiqiang-ku.png",
+    "researchAreas": [
+      "抗体药物与疾病靶点实验室"
+    ],
+    "publications": [
+      "Research contributions by Zhiqiang Ku,",
+      "Publications in 生物学"
+    ],
+    "email": "kuzhiqiang@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "抗体药物与疾病靶点实验室",
+    "field": "生物学",
+    "chinese_name": "库志强博士",
+    "english_name": "Zhiqiang Ku, Ph.D."
+  },
+  {
+    "id": 31,
+    "name": "Kai Lei, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/kai-lei-ph.-d..jpeg",
+    "researchAreas": [
+      "如何使受损和衰老组织再生出有功能的新组织，一直是生物学和临床医学面临的重大难题",
+      "其中一个主要障碍是我们缺乏对调节再生机制的彻底理解",
+      "为了解决这一问题，我们的实验室研究了不同动物物种的支持再生的分子机制",
+      "通过对无脊椎动物和脊椎动物等模型的研究，结合遗传学、细胞生物学、生物化学、生物信息学和高通量技术等最先进的工具，以达到阐明不同物种成体干细胞调节机制的目的"
+    ],
+    "publications": [
+      "Gao C., Shi Q., Pan X., Chen J., Zhang Y., Lang J., Wen S., Liu X., Cheng TL., Lei K. (2024). Neuromuscular organoids model spinal neuromuscular pathologies in C9orf72 amyotrophic lateral sclerosis. Cell Reports, 43(3):113892.",
+      "Zhang W., Li X., Zhao Y., & Lei K. (2024). Protocol for culturing and functionally manipulating planarian neoblasts using SiR-DNA-based flow cytometry. STAR protocols, 5(1), 102877.",
+      "Chen J. J., Lei K. (2023). The known, unknown, and unknown unknowns of cell-cell communication in planarian regeneration. Zoological Research, 2023, 44(5): 981-992.",
+      "Zhao Y.*, Gao C.*, Pan X., Lei K. (2023). Emerging roles of mitochondria in animal regeneration. Cell Regeneration, 12(1):14."
+    ],
+    "email": "leikai @westlake.edu.cn",
+    "bio": "2006年武汉大学学士，2011年复旦大学发育生物学博士，2011-2018年美国Stowers研究所Sánchez Alvarado教授实验室（HHMI）博士后，2018年10月全职加入西湖大学生命科学学院。曾获吴瑞奖学金、强生亚洲生命科学优秀论文奖等荣誉。在Developmental Cell、Neuron、PNAS、Current Biology、Human Molecular Genetics、iScience、Cell Regeneration等期刊发表多篇研究论文，受邀在Cell Regeneration，Zoological Research以及中国细胞生物学学报撰写综述。",
+    "website": "https://lei.lab.westlake.edu.cn/",
+    "lab": "干细胞再殖和组织再生研究实验室",
+    "field": "生物学",
+    "chinese_name": "雷凯博士",
+    "english_name": "Kai Lei, Ph. D."
+  },
+  {
+    "id": 32,
+    "name": "Bo Li,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/bo-li.jpeg",
+    "researchAreas": [
+      "神经科学实验室"
+    ],
+    "publications": [
+      "Research contributions by Bo Li,",
+      "Publications in 生物学"
+    ],
+    "email": "libo@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "神经科学实验室",
+    "field": "生物学",
+    "chinese_name": "李波博士",
+    "english_name": "Bo Li, Ph.D."
+  },
+  {
+    "id": 33,
+    "name": "Dapeng Li, Ph. D.",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/dapeng-li-ph.-d..jpeg",
+    "researchAreas": [
+      "疫苗学与免疫治疗实验室"
+    ],
+    "publications": [
+      "Research contributions by Dapeng Li, Ph. D.",
+      "Publications in 生物学"
+    ],
+    "email": "lidapeng@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "疫苗学与免疫治疗实验室",
+    "field": "生物学",
+    "chinese_name": "李大鹏博士",
+    "english_name": "Dapeng Li, Ph. D."
+  },
+  {
+    "id": 34,
+    "name": "Jun LI,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/jun-li.jpeg",
+    "researchAreas": [
+      "染色体不稳定性与肿瘤转移生物学实验室"
+    ],
+    "publications": [
+      "Research contributions by Jun LI,",
+      "Publications in 生物学"
+    ],
+    "email": "lij@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "染色体不稳定性与肿瘤转移生物学实验室",
+    "field": "生物学",
+    "chinese_name": "李俊博士",
+    "english_name": "Jun LI, Ph.D."
+  },
+  {
+    "id": 35,
+    "name": "Li LI,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/li-li.png",
+    "researchAreas": [
+      "谱系示踪与表观遗传调控实验室"
+    ],
+    "publications": [
+      "Research contributions by Li LI,",
+      "Publications in 生物学"
+    ],
+    "email": "lili@westlake.edu.cn",
+    "bio": "文件形式发送到以上邮箱，并以“应聘岗位-本人姓名“为邮件标题",
+    "website": "https://lili-lineagelab.com/",
+    "lab": "谱系示踪与表观遗传调控实验室",
+    "field": "生物学",
+    "chinese_name": "李莉博士",
+    "english_name": "Li LI, Ph.D."
+  },
+  {
+    "id": 36,
+    "name": "Xiaobo Li, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xiaobo-li-ph.-d..jpeg",
+    "researchAreas": [
+      "长期目标：光合生物（陆地植物、藻类及光合细菌）遍布陆地和海洋，为人类提供氧气、食物、能源、材料以及药物",
+      "李小波课题组致力于阐明光合生物能量代谢及相关调控机制，开发光合生物遗传学与合成生物学研究的革命性工具，为生命科学研究和现代生物技术产业输送高素质人才",
+      "当前研究方向：我们将采用飞速发展的基因组编辑等技术，利用西湖大学的机器人工作站、多组学平台及植物-藻类表型分析平台，对淡水和海洋藻类的能量代谢和逆境生理展开生物化学、基因组学及合成生物学研究",
+      "一、环境胁迫对叶绿体能量代谢的影响"
+    ],
+    "publications": [
+      "A rapid aureochrome opto-switch enables diatom acclimation to dynamic light. Nature Communications. 15:5578.",
+      "Structural basis for an early stage of the photosystem II repair cycle in Chlamydomonas reinhardtii. Nature Communications. 15:5211.",
+      "A chlorophyll c synthase widely co-opted by phytoplankton. Science. 382(6666):92-98.",
+      "An unexpected hydratase synthesizes the green light-absorbing pigment fucoxanthin. Plant Cell. 35(8):3053-3072."
+    ],
+    "email": "lixiaobo@westlake.edu.cn",
+    "bio": "李小波，江苏宿迁人，长期从事植物学和微生物学研究。2007年毕业于西安交通大学，获得生物工程学士学位。2007-2012年在密歇根州立大学攻读植物学博士学位。先后在斯坦福卡内基研究所（2012-2016）和普林斯顿大学（2016-2018）进行博士后研究。获得了美国遗传学会的DeLill Nasser奖(2016)，国际植物脂类代谢论坛的 Paul Stumpf奖 (2016)，以及美国植物学家协会的Robert Rabson奖 (2016)。于2018年加入西湖大学任特聘研究员。",
+    "website": "",
+    "lab": "叶绿体系统与合成生物学实验室",
+    "field": "生物学",
+    "chinese_name": "李小波博士",
+    "english_name": "Xiaobo Li, Ph. D."
+  },
+  {
+    "id": 37,
+    "name": "Xiaoyi LI,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xiaoyi-li.jpeg",
+    "researchAreas": [
+      "基因编辑和功能基因组学实验室"
+    ],
+    "publications": [
+      "Research contributions by Xiaoyi LI,",
+      "Publications in 生物学"
+    ],
+    "email": "lixiaoyi10@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "基因编辑和功能基因组学实验室",
+    "field": "生物学",
+    "chinese_name": "李晓弈博士",
+    "english_name": "Xiaoyi LI, Ph.D."
+  },
+  {
+    "id": 38,
+    "name": "Xu Li,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xu-li.jpeg",
+    "researchAreas": [
+      "实验室的科研方向是结合功能蛋白质组学、计算生物学及分子药理学方法，研究和认识蛋白质信号网络如何影响人类的生命活动",
+      "通过系统研究蛋白质信号网络及其在复杂疾病中的动态调节与重编程，揭示复杂疾病发生发展的机理，为肿瘤、神经退行性疾病及感染性疾病开发基于全新药物药理的靶向药物",
+      "实验室自主建立了涵盖了几乎所有人类疾病相关蛋白，数十万连接的高质量蛋白网络，以及神经退行性疾病，血液系统肿瘤等病理状态下的蛋白重编程网络",
+      "利用高维生物学结合人工智能辅助药物设计，团队目前正在开发一系列针对神经退行性疾病、肿瘤等复杂疾病的小分子药物及蛋白类药物"
+    ],
+    "publications": [
+      "FBXO42 facilitates Notch signaling activation and global chromatin relaxation by promoting K63-linked polyubiquitination of RBPJ. Science Advances",
+      "Low-density Lipoprotein Receptor-related Protein 1 Mediates Notch Pathway Activation. Developmental Cell 56:2902-2919",
+      "AXL is a candidate receptor for SARS-CoV-2 that promotes infection of pulmonary and bronchial epithelial Cells. Cell Research 31:126-140",
+      "Elucidation of WW domain ligand binding specificities in the Hippo pathway reveals STXBP4 as YAP inhibitor. EMBO Journal 39:e102406"
+    ],
+    "email": "lixu@westlake.edu.cn",
+    "bio": "李旭，本科毕业于清华大学生命科学与技术系，博士毕业于美国南加州大学药学院，此后在美国希望之城国家医学中心及德克萨斯大学安德森癌症中心进行博士后研究工作， 2018年加入西湖大学生命科学学院，任功能蛋白质组学与复杂疾病实验室负责人。",
+    "website": "",
+    "lab": "功能蛋白质组学与复杂疾病实验室",
+    "field": "生物学",
+    "chinese_name": "李旭博士",
+    "english_name": "Xu Li, Ph.D."
+  },
+  {
+    "id": 39,
+    "name": "Dan Liu,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/dan-liu.jpeg",
+    "researchAreas": [
+      "挖掘免疫细胞与其微环境相互作用的分子机制与功能",
+      "探索树突状细胞、单核细胞以及巨噬细胞等髓系细胞的发育与功能",
+      "研究免疫细胞如何协调执行针对自身免疫病及肿瘤的免疫监视"
+    ],
+    "publications": [
+      "Research contributions by Dan Liu,",
+      "Publications in 生物学"
+    ],
+    "email": "liudan@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "动态免疫学与成像实验室",
+    "field": "生物学",
+    "chinese_name": "刘丹博士",
+    "english_name": "Dan Liu, Ph.D."
+  },
+  {
+    "id": 40,
+    "name": "Ding LIU,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/ding-liu.jpeg",
+    "researchAreas": [
+      "社交神经网络实验室"
+    ],
+    "publications": [
+      "Research contributions by Ding LIU,",
+      "Publications in 生物学"
+    ],
+    "email": "liuding@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "社交神经网络实验室",
+    "field": "生物学",
+    "chinese_name": "刘鼎博士",
+    "english_name": "Ding LIU, Ph.D."
+  },
+  {
+    "id": 41,
+    "name": "Lizhong Liu,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/lizhong-liu.png",
+    "researchAreas": [
+      "干细胞与胚胎发育实验室"
+    ],
+    "publications": [
+      "Research contributions by Lizhong Liu,",
+      "Publications in 生物学"
+    ],
+    "email": "liulizhong@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "干细胞与胚胎发育实验室",
+    "field": "生物学",
+    "chinese_name": "刘立中博士",
+    "english_name": "Lizhong Liu, Ph.D."
+  },
+  {
+    "id": 42,
+    "name": "Xiaodong (Ethan) Liu,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xiaodong-ethan-liu.jpeg",
+    "researchAreas": [
+      "诱导干细胞与发育再生医学实验室"
+    ],
+    "publications": [
+      "Research contributions by Xiaodong (Ethan) Liu,",
+      "Publications in 生物学"
+    ],
+    "email": "liuxiaodong@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "诱导干细胞与发育再生医学实验室",
+    "field": "生物学",
+    "chinese_name": "刘晓东 博士",
+    "english_name": "Xiaodong (Ethan) Liu, Ph.D."
+  },
+  {
+    "id": 43,
+    "name": "Changliang Liu,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/changliang-liu.png",
+    "researchAreas": [
+      "神经信号传导实验室"
+    ],
+    "publications": [
+      "Research contributions by Changliang Liu,",
+      "Publications in 生物学"
+    ],
+    "email": "liuchangliang@westlake.edu.cn",
+    "bio": "",
+    "website": "https://www.changliangliu-lab.com",
+    "lab": "神经信号传导实验室",
+    "field": "生物学",
+    "chinese_name": "刘长亮 博士",
+    "english_name": "Changliang Liu, Ph.D."
+  },
+  {
+    "id": 44,
+    "name": "Zixu Liu,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/zixu-liu.jpeg",
+    "researchAreas": [
+      "我们实验室的研究兴趣集中于病原微生物感染过程中先天免疫反应与炎症发生的分子机制",
+      "“炎症”这一古老的名词，可追溯到古罗马时期对“红、肿、热、痛、功能丧失”等体征的直观描述",
+      "在病原微生物感染过程中，宿主的免疫应答会触发炎症相关基因的诱导转录等生理反应",
+      "然而，如果这一防御性机制失去精准调控，将可能转化为“隐形杀手”——过度激活导致的不可逆的机体损伤等免疫病理反应"
+    ],
+    "publications": [
+      "Yi Y, Xu W, Mi P, Ye S, Chen L, Alto NM, Liu Z (2025). Deubiquitinase-dependent transcriptional silencing controls inflammation. Cell Res. 1-12.",
+      "Liu Z, Mar BK, Hanners NW, Perelman SP, Kanchwala M, Xing C, Schoggins JW, Alto NM (2019). A NIK-SIX signalling axis controls inflammation by targeted silencing of non-canonical NF-κB. Nature. 568, 249-253.",
+      "Liu Z, Wu Y, Yang F, Zhang Y, Chen S, Xie Q, Tian X, Zhou JM (2013). BIK1 interacts with PEPRs to mediate ethylene-induced immunity. Proc. Nat. Acad. Sci. USA. 110, 6205-6210.",
+      "Liu T*, Liu Z*, Song C, Hu Y, Han Z, She J, Fan F, Wang J, Jin C, Chang J, Zhou JM, Chai J (2012). Chitin-induced dimerization actives a plant immune receptor. Science. 336, 1160-"
+    ],
+    "email": "liuzixu@westlake.edu.cn",
+    "bio": "刘自旭，2013年获南京大学/北京生命科学研究所联合培养博士。于2013年底至2020年底期间，在德克萨斯大学西南医学中心（UT Southwestern Medical Center, Dallas）从事博士后研究。2020年11月加入西湖大学，任助理教授、特聘研究员。",
+    "website": "https://liuzixu.lab.westlake.edu.cn/home/index.html",
+    "lab": "先天免疫与炎症实验室",
+    "field": "生物学",
+    "chinese_name": "刘自旭博士",
+    "english_name": "Zixu Liu, Ph.D."
+  },
+  {
+    "id": 45,
+    "name": "Peilong Lu, Ph. D.",
+    "title": "Professor",
+    "department": "School of Science",
+    "photo": "/images/faculty/peilong-lu-ph.-d..jpeg",
+    "researchAreas": [
+      "卢培龙博士在建立独立实验室后，同华盛顿大学合作完成了纳米孔膜蛋白的精确设计，证明人工设计的跨膜蛋白可以被精准设计并行使功能",
+      "在博士后期间从头精确设计了多次穿膜蛋白质的三维结构",
+      "在攻读博士期间主要从事蛋白质结构生物学研究，解析了γ-分泌酶等复合物的精细三维结构。曾多次受邀在相关领域的国际会议(Gordon Research Conference, Protein Society Meeting)上进行口头报告，多次受邀为PNAS等期刊审稿，申请相关美国专利2项",
+      "主持科技部重点研发计划（合成生物学青年项目）与国家自然科学基金委青年科学基金等科研项目。"
+    ],
+    "publications": [
+      "Zhu J*, Liang M*, Sun K*, Wei Y, Guo R, Zhang L, Shi J, Ma D, Hu Q, Huang G, Lu P#. De novo design of transmembrane fluorescence-activating proteins. Nature (2025).",
+      "Sun K*, Li S*, Zheng B*, Zhu Y*, Wang T*, Liang M, Yao Y, Zhang K, Zhang J, Li H, Han D, Zheng J, Coventry B, Cao L, Baker D, Liu L#, Lu P#. Accurate de novo design of heterochiral protein-protein interactions. Cell Res. 2024 Dec;34(12):846-858.",
+      "Peng Z, Lu P#, Yang J#. AI accurately predicting the structure of biomolecular interactions. Cell Res. 2024 Sep;34(9):601-602.",
+      "Höcker B*, Lu P*, Glasgow A*, Marks DS*, Chatterjee P*, Slusky JSG*, Schueler-Furman O*, Huang P*. How can the protein design community best support biologists who want to harness AI tools for protein structure prediction and design? Cell Syst. 2023 Aug 16;14(8):629-632."
+    ],
+    "email": "lupeilong@westlake.edu.cn",
+    "bio": "卢培龙（1988- ），河北吴桥人，从事合成生物学、生物物理学、生物化学与计算生物学多学科交叉研究，研究方向为蛋白质设计；2009年毕业于中国科学技术大学生命学院，并获得学士学位；2014年毕业于清华大学生命学院并获得理学博士学位；随后在美国华盛顿大学（西雅图）蛋白质设计研究所进行博士后研究。于2019年全职加入西湖大学生命科学学院任特聘研究员（Principal Investigator），组建蛋白质设计/合成生物学实验室，并入选当年《麻省理工科技评论》35岁以下科技创新35人（中国）。",
+    "website": "https://www.labxing.com/lab/693/home",
+    "lab": "蛋白质设计实验室",
+    "field": "生物学",
+    "chinese_name": "卢培龙博士",
+    "english_name": "Peilong Lu, Ph. D."
+  },
+  {
+    "id": 46,
+    "name": "Cheng Lyu,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/cheng-lyu.jpeg",
+    "researchAreas": [
+      "大脑认知功能与发育实验室"
+    ],
+    "publications": [
+      "Research contributions by Cheng Lyu,",
+      "Publications in 生物学"
+    ],
+    "email": "lyucheng@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "大脑认知功能与发育实验室",
+    "field": "生物学",
+    "chinese_name": "吕程博士",
+    "english_name": "Cheng Lyu, Ph.D."
+  },
+  {
+    "id": 47,
+    "name": "Xuelian Luo,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xuelian-luo.png",
+    "researchAreas": [
+      "信号转导与癌症生物学实验室"
+    ],
+    "publications": [
+      "Research contributions by Xuelian Luo,",
+      "Publications in 生物学"
+    ],
+    "email": "luoxuelian@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "信号转导与癌症生物学实验室",
+    "field": "生物学",
+    "chinese_name": "罗雪莲博士",
+    "english_name": "Xuelian Luo, Ph.D."
+  },
+  {
+    "id": 48,
+    "name": "Dan Ma, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/dan-ma-ph.-d..jpeg",
+    "researchAreas": [
+      "马丹博士多年来致力于研究疾病相关蛋白的结构与功能，尤其在膜蛋白研究领域具有丰富的经验",
+      "她的研究工作取得了多项重要成果，包括：",
+      "1. 线粒体丙酮酸载体（MPC）： MPC负责将丙酮酸这一重要的细胞代谢物转运至线粒体内",
+      "马丹实验室解析了线粒体丙酮酸载体的冷冻电镜结构，揭示了MPC的工作机制及抑制机制，为针对代谢紊乱的药物开发提供了重要依据"
+    ],
+    "publications": [
+      "Ma D, Wang Z, Merrikh C, Lang K, Lu P, Li X, Merrikh H, Rao Z, Xu W. Crystal structure of a membrane-bound O-acyltransferase. Nature. 2018; 562(7726):286-290.",
+      "Lu P*, Bai X*, Ma D*, Xie T, Yan C, Sun L, Yang G, Zhao Y, Zhou R, Sheres S, Shi Y. Three-dimensional structure of human γ-secretase. Nature. 2014; 512(7513):166-70.",
+      "Lu P*, Ma D*, Chen Y, Guo Y, Chen GQ, Deng H, Shi Y. L-glutamine provides acid resistance for Escherichia coli through enzymatic release of ammonia. Cell Res. 2013; 23(5):635-44."
+    ],
+    "email": "madan@westlake.edu.cn",
+    "bio": "马丹博士于2009年获得山东大学学士学位，并于2014年获得清华大学生物学博士学位。随后，她在华盛顿大学（西雅图）完成了博士后训练，期间获得了Jane Coffin Childs纪念基金会的博士后奖学金。2019年，马丹博士加入了西湖大学生命科学学院，并创立了蛋白质结构与功能研究实验室。她的实验室主要研究重大人类疾病中的细胞代谢调控及微环境重塑机制。",
+    "website": "",
+    "lab": "蛋白质结构与功能研究实验室",
+    "field": "生物学",
+    "chinese_name": "马丹博士",
+    "english_name": "Dan Ma, Ph. D."
+  },
+  {
+    "id": 49,
+    "name": "Lijia Ma, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/lijia-ma-ph.-d..png",
+    "researchAreas": [
+      "月于中国科学院遗传与发育生物学研究所短期访问",
+      "年在芝加哥大学基因组学与系统生物学研究所进行博士后研究"
+    ],
+    "publications": [
+      "1．Y. Liu*, Z. Lu*, P. Wu*, Z. Liang, Z. Yu, K. Ni , L. Ma# (2024). “The Transpeptidase Sortase A Binds Nucleic Acids and Mediates Mammalian Cell Labeling.” Advanced Science : e2305605.",
+      "2．H. Chen, Z. Lu and L. Ma# (2024). “A top variant identification pipeline for protein engineering.” Cell Systems 15(2): 105-106.",
+      "3．J. Li*, P. Wu*, Z. Cao, G. Huang, Z. Lu, J. Yan, H. Zhang, Y. Zhou, R. Liu, H. Chen, L. Ma# and M. Luo# (2024).“Machine learning-based prediction models to guide the selection of Cas9 variants for efficient gene editing.” Cell Reports 43 (2): 113765.",
+      "4．H. Zhang*, J. Yan*, Z. Lu*, Y. Zhou, Q. Zhang, T. Cui, Y. Li, H. Chen and L. Ma# (2023). “Deep sampling of gRNA in the human genome and deep-learning-informed prediction of gRNA activities.” Cell Discovery 9(1): 48."
+    ],
+    "email": "malijia@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "功能基因组学与生物信息学实验室",
+    "field": "生物学",
+    "chinese_name": "马丽佳博士",
+    "english_name": "Lijia Ma, Ph. D."
+  },
+  {
+    "id": 50,
+    "name": "Qiufu Ma,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/qiufu-ma.jpeg",
+    "researchAreas": [
+      "系统生理和针灸实验室"
+    ],
+    "publications": [
+      "Research contributions by Qiufu Ma,",
+      "Publications in 生物学"
+    ],
+    "email": "maqiufu@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "系统生理和针灸实验室",
+    "field": "生物学",
+    "chinese_name": "马秋富博士",
+    "english_name": "Qiufu Ma, Ph.D."
+  },
+  {
+    "id": 51,
+    "name": "Xianjue Ma, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xianjue-ma-ph.-d..png",
+    "researchAreas": [
+      "肿瘤发生是一个复杂的生物学过程，涉及多种细胞类型、信号通路以及微环境之间的精密相互作用",
+      "在这一过程中，细胞间通讯（intercellular communication）和器官间通讯（inter-organ communication）起着核心作用，深刻影响着肿瘤的发生、发展、转移以及免疫逃逸等重要环节",
+      "马仙珏博士长期致力于肿瘤遗传学基础研究，课题组利用黑腹果蝇、细胞和小鼠模型，结合单细胞技术、发育生物学、细胞生物学、生物化学与分子生物学等多学科手段，专注于揭示肿瘤发生过程中的细胞内/间通讯及器官间通讯的分子机制",
+      "课题组当前的研究方向主要包括以下几个方面："
+    ],
+    "publications": [
+      "Adipose tissue-secreted Spz5 promotes distal tumor progression via Toll-6-mediated Hh pathway activation in Drosophila. EMBO J., doi: 10.1038/s44318-025-00489-y.",
+      "Maternal aging increases offspring adult body size via transmission of donut-shaped mitochondria. Cell Res, 33(11):821-834.",
+      "E2 enzyme Bruce negatively regulates Hippo signaling through POSH-mediated expanded degradation. Cell Death Dis, 14(9):602.",
+      "Differential Ire1 determines loser cell fate in tumor-suppressive cell competition. Cell Rep, 42(11):113303."
+    ],
+    "email": "maxianjue@westlake.edu.cn",
+    "bio": "马仙珏（1987-），遗传学科研工作者。2009年与2014年分别在同济大学获得学士和博士学位；2014年至2019年先后在美国约翰霍普金斯大学医学院HHMI）和耶鲁大学医学院 (HHMI) 从事博士后研究。于2019年6月入职西湖大学生命科学学院任特聘研究员，组建肿瘤信号转导与细胞通讯实验室。",
+    "website": "",
+    "lab": "肿瘤信号转导与细胞通讯实验室",
+    "field": "生物学",
+    "chinese_name": "马仙珏博士",
+    "english_name": "Xianjue Ma, Ph. D."
+  },
+  {
+    "id": 52,
+    "name": "Duanqing Pei, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/duanqing-pei-ph.-d..jpeg",
+    "researchAreas": [
+      "裴端卿教授回国后开始细胞命运调控研究，以诱导多能干细胞（iPSC）作为实验模型，建立并优化了iPS研究平台技术",
+      "发现：1）维生素C促进iPSC诱导效率",
+      "2）EMT/MET驱动体细胞重编程",
+      "3）人尿液上皮细胞为起始细胞的多能干细胞/神经干细胞"
+    ],
+    "publications": [
+      "Liu J, Han Q, Peng T, Peng M, Wei B, Li D, Wang X, Yu S, Yang J, Cao S, Huang K, Hutchins AP, Liu H, Kuang J, Zhou Z, Chen J, Wu H, Guo L, Chen Y, Chen Y, Li X, Wu H, Liao B, He W, Song H, Yao H, Pan G, Chen J, Pei D. The oncogene c-Jun impedes somatic cell reprogramming, Nature Cell Biology, 2015;17(7):856-867.",
+      "Li D, Liu J, Yang X, Zhou C, Guo J, Wu C, Qin Y, Guo L, He J, Yu S, Liu H, Wang X, Wu F, Kuang J, Hutchins AP, Chen J, & Pei D. Chromatin Accessibility Dynamics during iPSC Reprogramming. Cell Stem Cell 2017 21(6):819-833 e816.",
+      "Cao, S. T.; Yu, S. Y.; Li, D. W.; Ye, J.; Yang, X. J.; Li, C.; Wang, X. S.; Mai, Y. B.; Qin, Y.; Wu, J.; He, J. P.; Zhou, C. H.; Liu, H.; Zhao, B. T.; Shu, X. D.; Wu, C. M.; Chen, R. P.; Chan, W. Y.; Pan, G. J.; Chen, J. K.; Liu, J.; Pei, D. Q. Chromatin Accessibility Dynamics during Chemical Induction of Pluripotency. Cell Stem Cell 2018, 22, 529-+.",
+      "5.Wang, B.; Wu, L.; Li, D.; Liu, Y.; Guo, J.; Li, C.; Yao, Y.; Wang, Y.; Zhao, G.; Wang, X.; Fu, M.; Liu, H.; Cao, S.; Wu, C.; Yu, S.; Zhou, C.; Qin, Y.; Kuang, J.; Ming, J.; Chu, S.; Yang, X.; Zhu, P.; Pan, G.; Chen, J.; Liu, J.; Pei, D. Induction of Pluripotent Stem Cells from Mouse Embryonic Fibroblasts by Jdp2-Jhdm1b-Mkk6-Glis1-Nanog-Essrb-Sall"
+    ],
+    "email": "peiduanqing@westlake.edu.cn",
+    "bio": "裴端卿教授， 1991年获得美国宾夕法尼亚大学博士学位，1991至1996年，在美国密西根大学医学院从事博士后研究，1996年9月至2004年7月在美国明尼苏达大学医学院药理系，历任助理教授、副教授（Tenured）。2002年回国，受聘于清华大学；2004年8月受聘于中国科学院广州生物医药与健康研究院，曾任副院长、院长、研究员、博导；2015年10月起，开始筹建广州再生医学与健康广东省实验室；2020年5月加入西湖大学。",
+    "website": "",
+    "lab": "细胞命运调控实验室",
+    "field": "生物学",
+    "chinese_name": "裴端卿博士",
+    "english_name": "Duanqing Pei, Ph. D."
+  },
+  {
+    "id": 53,
+    "name": "Kiryl D. Piatkevich, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/kiryl-d.-piatkevich-ph.-d..jpeg",
+    "researchAreas": [
+      "Piatkevich博士的研究方向是研发和设计尖端分子和成像技术，用于分析、控制和修复复杂生物系统，如大脑",
+      "设计用于光学记录和操控神经元活动的遗传编码分子工具，以及用于神经元解剖学追踪的荧光探针",
+      "这是一个跨学科研究计划，涵盖合成和化学生物学、生物工程、生物化学、生物技术、分子体内成像、神经科学、机器人和细胞生物学等领域",
+      "Piatkevich实验室将系统地应用其研发的技术来揭示脑紊乱的分子机制并揭示神经编码的基本原理"
+    ],
+    "publications": [
+      "1.Piatkevich K.D.#, Bensussen S.#, Tseng H.#, Shroff S.N., Lopez-Huerta V.G., Park D., Jung E.E., Shemesh O.A., Straub C., Gritton H.J., Romano M.F, Costa E., Sabatini B.L., Fu Z, Boyden E.S., Han X. Population imaging of neural activity in awake behaving mice.Nature 2019,in press(# equal contribution).",
+      "Qian Y.#,Piatkevich K.D.#, McLarney B.#, Abdelfattah A.S., Mehta S., Gottschalk S., Molina R.S., Zhang W., Drobizhev M., Hughes T.E., Zhang J., Schreiter E.R., Shoham S., Razansky D., Boyden E.S., Campbell R.E. A Genetically Encoded Near-Infrared Fluorescent Calcium Ion Indicator.Nature Methods, 16 (2), 171 (# equal contribution). 3.Piatkevich K.D.#, Jung E.E.#, Straub C., Linghu C., Park D., Suk H.J., Hochbaum D.R., Goodwin D., Pnevmatikakis E., Pak N., Kawashima T., Yang C.-T., Rhoades J.L., Shemesh O., Asano S., Yoon Y.-G., Freifeld L., Saulnier J., Riegler C., Engert F., Hughes T., Drobizhev M., Szabo B., Ahrens M.B., Flavell S.W., Sabatini B.L., Boyden E.S. A Robotic multidimensional directed evolution approach applied to fluorescent voltage reporters.Nature Chemical Biology, 14 (4), 352 (# equal contribution). 4.Piatkevich K.D., Suk H.J., Suhasa B.K., Yoshida F., DeGennaro E.M., Dro bizhev M., Hughes T.E., Desimone R., Boyden E.S.*, Verkhusha V.V. Near-infrared fluorescence proteins engineered from bacterial phytochromes in neuroimaging.Biophys. J. 113(10), 2299-",
+      "6.Piatkevich K.D.*, Murdock M.H., Subach F.V.* Advances in engineering and application of optogenetic indicators for neuroscience.Applied Sciences. 2019, 9(3),",
+      "Tillberg P.W.#, Chen F.#,Piatkevich K.D., Zhao Y., Yu C.C., English B.P., Gao L., Martorell A., Suk H.J., Yoshida F., DeGennaro E.M., Roossien D.H., Gong G., Seneviratne U., Tannenbaum S.R., Desimone R., Cai D., Boyden E.S. Protein-retention expansion microscopy of cells and tissues labeled using standard fluorescent proteins and antibodies.Nature Biotechnology. 34 (9), 987-992 (# equal contribution)."
+    ],
+    "email": "kiryl.piatkevich@westlake.edu.cn",
+    "bio": "Kiryl Piatkevich为西湖大学生命科学学院助理教授。从幼年开始，Piatkevich博士就对化学产生了极大的兴趣。出于对科学的热情，他15岁于白俄罗斯国立大学Lyceum开始学习化学专业。从Lyceum毕业后，Piatkevich博士继续在罗蒙诺索夫莫斯科国立大学攻读硕士学位，同时从事有机金属、分析化学、物理化学和生物有机化学等研究。在获得荣誉理学硕士学位后，Piatkevich博士成功获得继续攻读莫斯科国立大学与纽约阿尔伯特爱因斯坦医学院联合培养博士的机会，致力于开发小型哺乳动物活体成像的创新方法。获得化学博士学位后，Piatkevich博士作为博士后研究员加入麻省理工学院光遗传",
+    "website": "https://www.piatkevich-lab.com/people",
+    "lab": "分子生物工程实验室",
+    "field": "生物学",
+    "chinese_name": "Kiryl D. Piatkevich, Ph. D.",
+    "english_name": ""
+  },
+  {
+    "id": 54,
+    "name": "Weike Pei,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/weike-pei.jpeg",
+    "researchAreas": [
+      "免疫系统的发育由造血干细胞(Hematopoietic Stem Cells)开始，经历一系列细胞命运决定事件，最终形成谱系组成复杂的多细胞防御体系",
+      "‘细胞的命运是如何被决定的’一直以来都是发育免疫学的核心问题",
+      "我们的前期研究围绕谱系示踪(lineage tracing)新技术的开发与应用，在生理状态下解析造血干细胞的在体分化命运",
+      "我们开发了基于Polylox DNA条形码(barcoding)的高分辨率谱系示踪技术，应用该技术发现自然状态下仅有部分成体造血干细胞具有多谱系分化命运，修正了领域中关于“成体造血干细胞驱动造血”的传统观点 (Nature, 2017)"
+    ],
+    "publications": [
+      "Pei W*, Feyerabend TB*, Rössler J, Wang X, Postrach D, Busch K, Rode I, Klapproth K, Dietlein N, Quedenau C, Chen W, Sauer S, Wolf S, Höfer T, Rodewald HR. Polylox barcoding reveals haematopoietic stem cell fates realized in vivo. Nature. 2017; 548: 456-460.",
+      "(Featured in Nature Methods, Elected by Faculty of 1000)",
+      "Pei W*, Shang F*, Wang X*, Fanti AK, Greco A, Busch K, Klapproth K, Qin Zhang, Quedenau C, Sauer S, Feyerabend TB, Höfer T, Rodewald HR. Resolving fates and single-cell transcriptomes of hematopoietic stem cell clones by PolyloxExpress barcoding. Cell Stem Cell. 2020; 27: 383-395.(Cover Article, Preview feature in Cell Stem Cell)",
+      "Pei W*, Wang X*, Rössler J*, Feyerabend TB, Höfer T, Rodewald HR. Using Cre-recombinase-driven Polylox barcoding for in vivo fate mapping in mice. Nature Protocols. 2019; 14: 1820-1840."
+    ],
+    "email": "peiweike@westlake.edu.cn",
+    "bio": "裴唯珂，2018年博士毕业于德国海德堡大学，师从Hans-Reimer Rodewald院士。2018至2020年在德国癌症研究中心进行博士后训练，致力于开发新一代谱系示踪技术，研究造血干细胞命运调控与免疫系统发育。2020至2021年在哈佛医学院附属布莱根妇女医院担任Research Fellow，师从Vijay Kuchroo教授，研究神经免疫与肿瘤免疫治疗。主要研究工作发表在Nature, Cell Stem Cell, Nature Protocols, Cell Research, Nucleic Acids Research等期刊上，并申请国际专利一项、国家专利一项。2022年加入",
+    "website": "http://pei-lab.com/",
+    "lab": "干细胞与免疫治疗实验室",
+    "field": "生物学",
+    "chinese_name": "裴唯珂 博士",
+    "english_name": "Weike Pei, Ph.D."
+  },
+  {
+    "id": 55,
+    "name": "Enzhi Shen, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/enzhi-shen-ph.-d..jpeg",
+    "researchAreas": [
+      "非编码核酸生物学实验室"
+    ],
+    "publications": [
+      "Zhenzhen Li, Qikui Xu, Yan Zhang, Jing Zhong, Tianxiang Zhang, Junchao Xue, Shuxian Liu, Haishan Gao, Z. Z. Zhao Zhang, Jianping Wu*, En-Zhi Shen*. Mechanistic insights into RNA cleavage by human Argonaute2–siRNA complex. Cell Research, 1-12 (2025)",
+      "Lili, Li, Xiaoyin Tang, Xuanxuan Guo, Di Rao, Lin Zeng, Junchao Xue, Shuxian Liu, Shikui Tu, En-Zhi Shen. Spatiotemporal single-cell architecture of gene expression in the Caenorhabditis elegans germ cells. Cell Discovery. 11, 26 (2025)",
+      "Structural insights into RNA cleavage by PIWI Argonaute. Nature, 639, 250–259 (2025)",
+      "Junchao Xue, Gangming Zhang, En-Zhi Shen, “MicroRNAs unveiled: Nobel recognition of a revolutionary gene regulation mechanism”, hLife, 3, 1-4(2024)"
+    ],
+    "email": "shenenzhi@westlake.edu.cn",
+    "bio": "申恩志，河北秦皇岛人。2014年毕业于中国农业大学/北京生命科学研究所，获生物化学与分子生物学理学博士学位。2015年至2019年在麻省大学医学院RNA治疗研究所、诺贝尔奖得主Craig C. Mello实验室从事博士后研究，并得到Charles King奖学金支持。申恩志博士主要致力于非编码RNA的作用机制和生物学功能研究，曾以第一作者在Cell, Nature, Experimental Cell Research等杂志发表多篇学术论文，于2019年加入西湖大学任研究员，组建非编码核酸生物学实验室。",
+    "website": "",
+    "lab": "非编码核酸生物学实验室",
+    "field": "生物学",
+    "chinese_name": "申恩志博士",
+    "english_name": "Enzhi Shen, Ph. D."
+  },
+  {
+    "id": 56,
+    "name": "Huaizong Shen，Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/huaizong-shenph.-d..jpeg",
+    "researchAreas": [
+      "申怀宗实验室是专注于结构生物学基础研究和人工智能技术赋能的结构生物学与人工智能实验室。1）在基础研究方向，致力于阐明包括钾离子通道和受体蛋白在内的重要药物靶点的分子机理",
+      "2）在技术开发方向，致力于利用最先进的人工智能技术为结构生物学赋能。",
+      "）在技术开发方向，致力于利用最先进的人工智能技术为结构生物学赋能"
+    ],
+    "publications": [
+      "Yifei Wang*, Yuechan Wang*, Hui Yang*, Ao Li, Dan Ma, Huaizong Shen# (2025). Structural basis of phosphate export by human XPR",
+      "Cell Research. (*co-first authors, #correspondence author)",
+      "Zijie Zheng*, Yannan Qu*, Jiexin Chen*, Yuyue Tang, Dongliang Liu#, Zhuo Huang#, Huaizong Shen# (2025). AtKC1 inhibits AKT1 activation via its amino-terminal inhibitory domain. Plant Communications. (*co-first authors, #correspondence author)",
+      "Xiaohui Wang*, Xiaoshuai Shen*, Yannan Qu*, Heng Zhang*, Chu Wang*, Fan Yang#, Huaizong Shen# (2024). Structural insights into ion selectivity and transport mechanisms of Oryza sativa HKT2;1 and HKT2;2/1 transporters. Nature Plants. (*co-first authors, #correspondence author)"
+    ],
+    "email": "shenhuaizong@westlake.edu.cn",
+    "bio": "申怀宗博士，2008-2012年就读于山东大学生命科学学院并取得理学学士学位。2012-2017年就读于清华大学生命科学学院并取得理学博士学位，师从颜宁教授。2017-2019年于清华大学医学院从事博士后研究。在攻读博士学位和博士后工作期间主要从事真核电压门控钠离子通道（钠通道）的结构生物学研究，以第一作者或共同第一作者身份在Science上共发表研究论文5篇，参与Science和Cell文章各1篇。于2019年7月加入西湖大学生命科学学院任独立研究员（Principal Investigator）。",
+    "website": "",
+    "lab": "结构生物学与人工智能实验室",
+    "field": "生物学",
+    "chinese_name": "申怀宗博士",
+    "english_name": "Huaizong Shen，Ph. D."
+  },
+  {
+    "id": 57,
+    "name": "Hongjun Shi, Ph. D.",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/hongjun-shi-ph.-d..jpeg",
+    "researchAreas": [
+      "出生缺陷，尤其是先天性心脏病在普通人群中有相当高的发病率（１％），而其中已知病因的疾病类型仅占极少数，这严重限制了我们对该疾病的预防和干预",
+      "施红军博士的研究团队通过分析发病儿童及其亲属的全基因组序列， 继而利用转基因小鼠为疾病模型，发现并验证了多个全新的先天性心脏病致病基因并初步阐述其致病机制",
+      "其研究揭示了血流剪切力通过激活mTORC2-PLC-Notch信号通路，在心脏发育早期心内膜模式的形成中扮演了关键角色",
+      "他还揭示了特定的环境因素，如妊娠期缺氧，B族维生素不足，个别处方药物使用等，可引发胚胎细胞内质网应激反应、能量代谢紊乱或血流动力学改变，破坏心脏发育"
+    ],
+    "publications": [
+      "Shen D, Chen W, Liu J, Liu Y and Shi H. Quantitative analysis of methylmalonic acid in human plasma by LC-MS/MS after derivatization. Journal of Chromatography B. 2024;1248:124359.",
+      "Hartmut Cuny, Melissa Rapadas, Jessica Gereis, Ella M. M. A. Martin, Rosemary B. Kirk, Hongjun Shi, Sally L. Dunwoodie. NAD deficiency due to environmental factors or gene–environment interactions causes congenital malformations and miscarriage in mice. Proceedings of the National Academy of Sciences Feb 2020, 117 (",
+      "Shi, H., Enriquez, A., Rapadas, M., Martin, E.M.M.A., Wang, R., Moreau, J., Lim, C.K., Szot, J.O., Ip, E., Hughes, J.N., Sugimoto, K., Humphreys, D.T., McInerney-Leo, A.M., Leo, P.J., Maghzal, G.J., Halliday, J., Smith, J., Colley, A., Mark, P.R., Collins, F., Sillence, D.O., Winlaw, D.S., Ho, J.W.K., Guillemin, G.J., Brown, M.A., Kikuchi, K., Thomas, P.Q., Stocker, R., Giannoulatou, E., Chapman, G., Duncan, E.L., Sparrow, D.B., Dunwoodie, S.L., (2017). NAD Deficiency, Congenital Malformations, and Niacin Supplementation. New England Journal of Medicine 377, 544-552."
+    ],
+    "email": "shihongjun@westlake.edu.cn",
+    "bio": "施红军 （1975-），江苏通州人。2006年获Victoria University of Wellington生物医学一等荣誉学士学位(人类遗传学)。2012年获University of Otago病理学博士学位。2012-2017年在澳大利亚张任谦心脏研究所(Victor Chang Cardiac Research Institute) 发育和干细胞生物学部从事博士后研究，2015年升为高级博士后研究员，新南威尔士大学讲师，主要致力于心脏发育和先天性心脏病致病机理的研究。",
+    "website": "",
+    "lab": "心脏发育及再生实验室",
+    "field": "生物学",
+    "chinese_name": "施红军博士",
+    "english_name": "Hongjun Shi, Ph. D."
+  },
+  {
+    "id": 58,
+    "name": "Yigong Shi, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/yigong-shi-ph.-d..jpeg",
+    "researchAreas": [
+      "主要运用结构生物学、生物化学和生物物理手段研究细胞凋亡的分子机制、重要膜蛋白以及细胞内生物大分子机器的结构与功能"
+    ],
+    "publications": [
+      "Rui Bai, Ruixue Wan*, Lin Wang, Kui Xu, Qiangfeng Zhang, Jianlin Lei, Yigong Shi* (2021). Structure of the activated human minor spliceosome. Science, 371(6535): eabg",
+      "Guanghui Yang, Rui Zhou, Xuefei Guo, Chuangye Yan, Jianlin Lei, Yigong Shi (2020). Structural basis of γ-secretase inhibition and modulation by small molecule drugs. Cell, 184(2): 521-533.",
+      "Rui Bai, Ruixue Wan*, Chuangye Yan, Qi Jia, Jianlin Lei, Yigong Shi* (2020). Mechanism of spliceosome remodeling by the ATPase/helicase Prp2 and its coactivator Spp",
+      "Ruixue Wan, Rui Bai, Chuangye Yan, Jianlin Lei, Yigong Shi (2019). Structures of the Catalytically Activated Yeast Spliceosome Reveal the Mechanism of Branching. Cell, 177(2): 339-351."
+    ],
+    "email": "syg@westlake.edu.cn",
+    "bio": "施一公，1985年保送进入清华大学生物科学与技术系，1989年提前一年毕业，获学士学位；1995年获美国约翰霍普金斯大学医学院分子生物物理博士学位，随后在美国纪念斯隆-凯特琳癌症中心进行博士后研究；1998—2008年历任美国普林斯顿大学分子生物学系助理教授、副教授、教授、Warner-Lambert/Parke-Davis讲席教授。2008年全职回到清华大学工作，曾任清华大学副校长、生命科学与医学研究院院长。2018年至今，担任西湖大学讲席教授、校长。",
+    "website": "",
+    "lab": "结构生物学实验室",
+    "field": "生物学",
+    "chinese_name": "施一公博士",
+    "english_name": "Yigong Shi, Ph. D."
+  },
+  {
+    "id": 59,
+    "name": "Zhubing SHI,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/zhubing-shi.png",
+    "researchAreas": [
+      "染色体结构与功能实验室"
+    ],
+    "publications": [
+      "Research contributions by Zhubing SHI,",
+      "Publications in 生物学"
+    ],
+    "email": "shizhubing@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "染色体结构与功能实验室",
+    "field": "生物学",
+    "chinese_name": "史竹兵博士",
+    "english_name": "Zhubing SHI, Ph.D."
+  },
+  {
+    "id": 60,
+    "name": "Chun-Qing Song， Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/chun-qing-song-ph.-d..jpeg",
+    "researchAreas": [
+      "实验室主要致力于研究肝脏相关疾病（即肝癌和组织再生）的机制，改进CRISPR相关策略（包括先导编辑）用于遗传病校正（包括1型遗传性酪氨酸血症，HT1和α1-抗胰蛋白酶缺乏症， AATD)和活细胞DNA成像",
+      "我们开发了一种CRISPR FISHer实时成像系统，通过相分离介导的信号放大（https://www.nature.com/articles/s41422-022-00712-z），可以对活细胞中的非重复DNA进行高灵敏度成像",
+      "此外，宋博士通过全基因组CRISPR筛选确定了MAPK调节因子是肝脏中至关重要的肿瘤抑制因子",
+      "宋博士帮助提高了对CRISPR工程的理解：(1)化学修饰的向导RNA改进了基因组编辑，减少了体内外脱靶活性"
+    ],
+    "publications": [
+      "Huang, X. Y.#, Yang, D. #, Liu, Y.# et al., Shi, J., & Song, CQ. SETDB1 promotes mammalian liver regeneration by stimulating cytokine CSF3 in hepatocytes. Cell Reports, 2025, 44(6).",
+      "Li, Z.#, Li, Z.#, Zhang, Y., et al, Zhang, Z., Song, CQ＊, Wu, J.＊, & Shen, E. Z.＊ (2024). Mammalian PIWI–piRNA–target complexes reveal features for broad and efficient target silencing. Nature Structural and Molecular Biology, 2024, 31(8), 1222–1231.",
+      "Lyu, X. Y., Deng, Y., Huang, X. Y., Li, Z. Z., Fang, G. Q., Yang, D., Wang, F. L., Kang, W., Shen, E. Z.＊, & Song CQ＊. CRISPR FISHer enables high-sensitivity imaging of nonrepetitive DNA in living cells through phase separation-mediated signal amplification. Cell Research, 2022, 32(11), 969–981.",
+      "Yin, C. Q., & Song, CQ. Tumor Intrinsic Immunogenicity Suppressor SETDB1 Worsens the Prognosis of Patients with Hepatocellular Carcinoma. Cells, 2024,13(24)."
+    ],
+    "email": "songchunqing@westlake.edu.cn",
+    "bio": "宋春青，河北石家庄人，2014年于北京生命科学研究所/中国农业大学获得博士学位，博士期间的研究方向为线粒体蛋白组学和生物体衰老的机制研究。2015年3月至2019年9月在麻省大学医学院RNA治疗研究所进行博士后研究，研究肝癌发生的分子机制和利用基因编辑技术纠正基因突变相关的遗传病。2019年10月全职加入西湖大学任特聘研究员。",
+    "website": "",
+    "lab": "基因治疗生物学实验室",
+    "field": "生物学",
+    "chinese_name": "宋春青博士",
+    "english_name": "Chun-Qing Song， Ph. D."
+  },
+  {
+    "id": 61,
+    "name": "Thuan Beng Saw,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/thuan-beng-saw.png",
+    "researchAreas": [
+      "细胞如何精准定位并协同构建复杂器官？本实验室致力于探究细胞如何感知并应答其微环境中的力学信号，进而驱动组织形成、维持与修复——这些过程对健康和疾病至关重要",
+      "一个核心问题是：迁移、形态发生和稳态等复杂的细胞 / 组织层面功能，如何从力敏感分子传感器（如Piezo 离子通道、黏着斑复合物），以及细胞集体行为中“涌现”（即一种由底层简单互动自发形成高层复杂模式的特性）？通过融合跨学科技术——包括显微成像、微流控、计算机分析、生物物理测量以及细胞生物学与类器官模型——我们旨在解析这些涌现行为的基本原理，并推动其在创新性组织工程中的应用",
+      "此项工作与国内外顶尖实验室密切协作，共同推进"
+    ],
+    "publications": [
+      "Research contributions by Thuan Beng Saw,",
+      "Publications in 生物学"
+    ],
+    "email": "sawtb@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "细胞与组织生物物理学实验室",
+    "field": "生物学",
+    "chinese_name": "苏团民博士",
+    "english_name": "Thuan Beng Saw, Ph.D."
+  },
+  {
+    "id": 62,
+    "name": "Ren Sun,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/ren-sun.png",
+    "researchAreas": [
+      "系统病毒学与免疫组学实验室"
+    ],
+    "publications": [
+      "Research contributions by Ren Sun,",
+      "Publications in 生物学"
+    ],
+    "email": "sunren@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "系统病毒学与免疫组学实验室",
+    "field": "生物学",
+    "chinese_name": "孙仁博士",
+    "english_name": "Ren Sun, Ph.D."
+  },
+  {
+    "id": 63,
+    "name": "Yi Sun, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/yi-sun-ph.-d..jpeg",
+    "researchAreas": [
+      "系统神经科学与神经工程实验室"
+    ],
+    "publications": [
+      "1、Dana H*,Sun Y*, Mohar B*, Hulse B*, Kerlin A, Hasseman J, Tsegaye G, Tsang A, Wong A, Patel R, Macklin J, Chen Y, Konnerth A, Jayaraman V, Looger L, Schreiter E, Svoboda K, Kim D, High-performance calcium sensors for imaging activity in neuronal populations and microcompartments,Nature Methods, 16(7): 649-657, 2019 (*equal contribution). 2、Sun Y, Nern A, Franconville R, Dana H, Schreiter E, Looger L, Svoboda K, Kim D, Hermundstad A, Jayaraman V, Neural signatures of dynamic stimulus selection in Drosophila,Nature Neuroscience, 20(8): 1104-1113, 2017 (cover highlighted). 3、Fosque B*,Sun Y*, Dana H*, Yang C, Ohyama T, Tadross M, Patel R, Zlatic M, Kim D, Ahrens M, Jayaraman V, Looger LL, Schreiter E, Labeling of active neural circuits in vivo with designed calcium integrators,Science, 347(6223): 755–60, 2015 (*equal contribution). 4、Dana H, Mohar B,Sun Y, Narayan S, Gordus A, Hasseman J, Tsegaye G, Holt G, Patel R, Macklin J, Bargmann C, Ahrens M, Schreiter E, Jayaraman V, Looger L, Svoboda K, Kim D, Sensitive red protein calcium indicators for imaging neural activity,eLife,5:e12727, 2016 (lead author on Drosophila part). 5、Chen T, Wardill T,Sun Y, Pulver S, Renninger S, Baohan A, Schreiter E, Kerr R, Orger M, Jayaraman V, Looger L, Svoboda K, Kim D, Ultrasensitive fluorescent proteins for imaging neuronal activity,Nature, 499 (7458): 295-300, 2013 (lead author on Drosophila part). Google Scholar:https://scholar.google.com/citations?user=MGaoXkwAAAAJ&hl=en ORCID:http://orcid.org/0000-0002-1746-0404"
+    ],
+    "email": "sunyi@westlake.edu.cn",
+    "bio": "孙一，2003年于北京航空航天大学机械工程及自动化学院取得工学学士学位；2012年于中国科学院国家纳米科学中心物理化学专业取得理学博士学位；2012年至2018年在美国霍华德休斯医学研究所（HHMI Janelia）任研究专员。2018年加入西湖大学，任研究员，博士生导师，组建系统神经科学与神经工程实验室。",
+    "website": "",
+    "lab": "系统神经科学与神经工程实验室",
+    "field": "生物学",
+    "chinese_name": "孙一博士",
+    "english_name": "Yi Sun, Ph. D."
+  },
+  {
+    "id": 64,
+    "name": "Sida Shao, Ph. D.",
+    "title": "Professor",
+    "department": "School of Science",
+    "photo": "/images/faculty/sida-shao-ph.-d..jpeg",
+    "researchAreas": [
+      "化学生物学与组织再生实验室"
+    ],
+    "publications": [
+      "Research contributions by Sida Shao, Ph. D.",
+      "Publications in 化学"
+    ],
+    "email": "shaosida@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "化学生物学与组织再生实验室",
+    "field": "化学",
+    "chinese_name": "邵思达博士",
+    "english_name": "Sida Shao, Ph. D."
+  },
+  {
+    "id": 65,
+    "name": "Hongyun Tang, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/hongyun-tang-ph.-d..jpeg",
+    "researchAreas": [
+      "欢迎来到唐鸿云实验室，我们致力于开创可携带细胞器的胞外囊泡及胞间细胞器转移这一前沿领域",
+      "我们的研究旨在揭示细胞器转移的神秘过程，特别关注胞外囊泡在该过程中的作用",
+      "通过探索潜细胞器介导的细胞相互交流的机制，我们致力于理解这一过程在动物的衰老及衰老相关疾病中的重要作用",
+      "我们实验室的突破性发现鉴定了一种能够选择性地运输线粒体的细胞外囊泡，我们将其命名为线粒体囊（mitopher）"
+    ],
+    "publications": [
+      "Peng Liu, Jing Shi, Danli Sheng, Wenqing Lu, Jie Guo, Lei Gao, Xiaoqing Wang, Shaofeng Wu, Yanwen Feng, Dashan Dong, Xiaoshuai Huang, HongyunTang*(2023). Mitopherogenesis, a form of mitochondria-specific ectocytosis, regulates sperm mitochondrial quantity and fertility. Nat Cell Biol. Nov;25(11):1625-1636.",
+      "Xin Gong, Yanwen Feng, Hongyun Tang*(2021). A metabolic labeling protocol to enrich myristoylated proteins from Caenorhabditis elegans. STAR Protoc. 2(4):101013.",
+      "Hongyun Tang, Mingxue Cui, Min Han* (2021). Fatty acids impact sarcomere integrity through myristoylation and ER homeostasis. Cell Rep. 36(7):109539.",
+      "Hongyun Tang, Min Han* (2017). Principles of Chemical Biology: From Sexy Fatty Acids and EBV probes to Anti-Acid Antibiotic via Post-Biotics and Host-Microbe Metabolic Complementarity (Call, First section). Cell chemical biology 24, 647-648, doi:10.1016/j.chembiol.2017.06.006."
+    ],
+    "email": "tanghongyun@westlake.edu.cn",
+    "bio": "唐鸿云（1986-），西湖大学生命科学学院特聘研究员，博士生导师。2014年获得浙江大学生物化学与分子生物学专业博士学位；攻读博士学位期间，于2011年至2014年以访问交流博士身份在美国科罗拉多大学博尔德分校分子细胞发育生物学系学习；随后在美国霍华德休斯医学研究院和科罗拉多大学博尔德分校从事博士后研究。2018年1月加入西湖大学。",
+    "website": "",
+    "lab": "细胞器质量控制与衰老调控实验室",
+    "field": "生物学",
+    "chinese_name": "唐鸿云博士",
+    "english_name": "Hongyun Tang, Ph. D."
+  },
+  {
+    "id": 66,
+    "name": "Liang Tao, Ph. D.",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/liang-tao-ph.-d..jpeg",
+    "researchAreas": [
+      "）细菌毒素对宿主细胞功能的影响和作用机制的研究",
+      "）微生物在宿主内的适应及与宿主环境平衡的研究",
+      "）细菌蛋白和代谢物的工程改造及应用开发"
+    ],
+    "publications": [
+      "Human gut microbial aromatic amino acid and related metabolites prevent obesity through intestinal immune control. Nature Metabolism 7, 808-822",
+      "Bacterial toxins induce non-canonical migracytosis to aggravate acute inflammation. Cell Discovery 10, 112",
+      "De novo design of mini-protein binders broadly neutralizing Clostridioides difficile toxin B variants. Nature Communications 15: 8521",
+      "Molecular basis of TMPRSS2 recognition by Paeniclostridium sordellii hemorrhagic toxin. Nature Communications 15: 1976"
+    ],
+    "email": "taoliang@westlake.edu.cn",
+    "bio": "陶亮（1983-），浙江杭州人。2005年在中国科学技术大学获生命科学及计算机科学双学士学位，2010年于中国科学技术大学获生物学博士学位。2011-2017年先后在­堪萨斯大学医学中心和哈佛大学医学院从事博士后研究；2017年被聘为哈佛医学院讲师。2018年9月加入西湖大学任特聘研究员、助理教授（准聘）、博士生导师，2024年晋升为长聘副教授。",
+    "website": "https://tao.lab.westlake.edu.cn/",
+    "lab": "微生物宿主交互实验室",
+    "field": "生物学",
+    "chinese_name": "陶亮博士",
+    "english_name": "Liang Tao, Ph. D."
+  },
+  {
+    "id": 67,
+    "name": "Chao Tang,",
+    "title": "Professor",
+    "department": "School of Science",
+    "photo": "/images/faculty/chao-tang.jpeg",
+    "researchAreas": [
+      "汤超在统计物理、复杂系统、物理生物学、系统生物学等领域做了许多开创性工作，多年来着力用物理学思想及方法研究生物问题，探索生命系统中的定量规律和设计原理。主要工作包括：提出自组织临界性科学思想",
+      "提出蛋白质折叠中的统计物理理论—可设计性原理",
+      "应用非线性物理方法研究生物网络调控动力学问题，提出生物系统鲁棒性的理论解释",
+      "应用统计物理思想方法研究生物网络拓扑结构和功能的关系，揭示其背后的普适性设计原理"
+    ],
+    "publications": [
+      "H. Li, R. Helling, C. Tang, and N. Wingreen, “Emergence of preferred structures in a simple model of protein folding,” Science 273 (",
+      "F. Li, Y. Lu, T. Long, Q. Ouyang, and C. Tang, “The yeast cell-cycle network is robustly designed,” Proc. Natl. Acad. Sci. USA. 101 (",
+      "W. Ma, A. Trusina, H. El-Samad, W. Lim, and C. Tang, “Defining network topology that can perform biochemical adaptation,” Cell 138 (",
+      "J. Shu, C. Wu, Y. T. Wu, Z. Li, S. D. Shao, W. H. Zhao, X. Tang, H. Yang, L. J. Shen, X. H. Zuo, W. F. Yang, Y. Shi, X. C. Chi, H. Q. Zhang, G. Gao, Y. M. Shu, K. H. Yuan, W. W. He, C. Tang, Y. Zhao and H. K. Deng, “Induction of pluripotency in mouse somatic cells with lineage specifiers,” Cell 153 ("
+    ],
+    "email": "tangchao@westlake.edu.cn",
+    "bio": "汤超，中国科学院院士，现任西湖大学讲席教授、交叉科学中心主任，国家自然科学基金委交叉科学部主任，《定量生物学》杂志共同主编。汤超本科就读于中国科学技术大学近代力学系，1986年在美国芝加哥大学物理系获博士学位。博士后期间在布鲁克海文国家实验室和加州大学圣塔芭芭拉分校理论物理研究所工作。曾任美国加州大学旧金山分校终身正教授，北京大学前沿交叉学科研究院院长。",
+    "website": "https://tangc.lab.westlake.edu.cn/",
+    "lab": "交叉科学中心",
+    "field": "物理学",
+    "chinese_name": "汤超博士",
+    "english_name": "Chao Tang, Ph.D."
+  },
+  {
+    "id": 68,
+    "name": "Dieter A. Wolf, M.D.",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/dieter-a.-wolf-m.d..jpeg",
+    "researchAreas": [
+      "RNA与疾病实验室"
+    ],
+    "publications": [
+      "Research contributions by Dieter A. Wolf, M.D.",
+      "Publications in 生物学"
+    ],
+    "email": "dawolf@westlake.edu.cn",
+    "bio": "",
+    "website": "https://dieter-wolf-lab-westlake.mysxl.cn/",
+    "lab": "RNA与疾病实验室",
+    "field": "生物学",
+    "chinese_name": "Dieter A. Wolf, M.D.",
+    "english_name": ""
+  },
+  {
+    "id": 69,
+    "name": "Ruixue Wan,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/ruixue-wan.png",
+    "researchAreas": [
+      "生物大分子复合物结构与功能实验室"
+    ],
+    "publications": [
+      "Research contributions by Ruixue Wan,",
+      "Publications in 生物学"
+    ],
+    "email": "wanruixue@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "生物大分子复合物结构与功能实验室",
+    "field": "生物学",
+    "chinese_name": "万蕊雪博士",
+    "english_name": "Ruixue Wan, Ph.D."
+  },
+  {
+    "id": 70,
+    "name": "Yihan Wan,",
+    "title": "Professor",
+    "department": "School of Science",
+    "photo": "/images/faculty/yihan-wan.jpeg",
+    "researchAreas": [
+      "单分子动态转录组系统生物学实验室"
+    ],
+    "publications": [
+      "Research contributions by Yihan Wan,",
+      "Publications in 生物学"
+    ],
+    "email": "wanyihan@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "单分子动态转录组系统生物学实验室",
+    "field": "生物学",
+    "chinese_name": "万奕含博士",
+    "english_name": "Yihan Wan, Ph.D."
+  },
+  {
+    "id": 71,
+    "name": "Shou-Wen Wang,",
+    "title": "Professor",
+    "department": "School of Science",
+    "photo": "/images/faculty/shou-wen-wang.jpeg",
+    "researchAreas": [
+      "谱系追踪实验室"
+    ],
+    "publications": [
+      "Research contributions by Shou-Wen Wang,",
+      "Publications in 生物学"
+    ],
+    "email": "wangshouwen@westlake.edu.cn",
+    "bio": "",
+    "website": "https://www.shouwenwang-lab.com/",
+    "lab": "谱系追踪实验室",
+    "field": "生物学",
+    "chinese_name": "王寿文博士",
+    "english_name": "Shou-Wen Wang, Ph.D."
+  },
+  {
+    "id": 72,
+    "name": "Zhaoqian Wang,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/zhaoqian-wang.jpeg",
+    "researchAreas": [
+      "原位病毒学与结构免疫学实验室"
+    ],
+    "publications": [
+      "Research contributions by Zhaoqian Wang,",
+      "Publications in 生物学"
+    ],
+    "email": "wangzhaoqian@westlake.edu.cn",
+    "bio": "",
+    "website": "https://zw.lab.westlake.edu.cn/",
+    "lab": "原位病毒学与结构免疫学实验室",
+    "field": "生物学",
+    "chinese_name": "王炤乾博士",
+    "english_name": "Zhaoqian Wang, Ph.D."
+  },
+  {
+    "id": 73,
+    "name": "Yajie Wang,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/yajie-wang.jpeg",
+    "researchAreas": [
+      "1) 建立人工智能驱动的酶挖掘与工程改造平台，实现“设计-构建-测试-学习”（BDTL）的酶改造自动化技术体系，缩短优质酶资源挖掘与改造周期与投入",
+      "2) 通过解析新酶反应机制、创制新型人工辅酶、构建人工化学-酶偶联催化体系，高效绿色合成药物与生物活性化合物，突破酶促反应类型受限的技术瓶颈",
+      "3) 利用优质新酶元件，构建人工一碳（1C）同化路径及能量组装模块，提高1C生物转化率，实现1C（甲酸/甲醇/CO₂）到功能性蛋白的高效合成。"
+    ],
+    "publications": [
+      "Research contributions by Yajie Wang,",
+      "Publications in 材料科学与工程"
+    ],
+    "email": "wangyajie@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "合成生物学与生物催化实验室",
+    "field": "材料科学与工程",
+    "chinese_name": "王雅婕博士",
+    "english_name": "Yajie Wang, Ph.D."
+  },
+  {
+    "id": 74,
+    "name": "Lei Wei,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/lei-wei.jpeg",
+    "researchAreas": [
+      "病毒微生物与宿主相互作用实验室"
+    ],
+    "publications": [
+      "Research contributions by Lei Wei,",
+      "Publications in 生物学"
+    ],
+    "email": "weilei@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "病毒微生物与宿主相互作用实验室",
+    "field": "生物学",
+    "chinese_name": "魏磊博士",
+    "english_name": "Lei Wei, Ph.D."
+  },
+  {
+    "id": 75,
+    "name": "Jianping Wu，Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/jianping-wuph.-d..jpeg",
+    "researchAreas": [
+      "受精过程代表着新生命的开始",
+      "该过程异常会导致不孕不育症，已成为日益严峻的全球性公共卫生问题",
+      "根据世界卫生组织的最新数据，全球大约六分之一的成年人受到不孕不育症的影响",
+      "吴建平实验室致力于探索受精过程的结构基础，即通过结构生物学手段对受精过程的相关重要蛋白和蛋白复合物展开深入的研究，以揭示受精过程的机理，帮助理解生命诞生的基本过程，并为不孕不育症的诊断、治疗和药物开发提供新思路"
+    ],
+    "publications": [
+      "Li, Z.*, Xu, Q.*, Zhong, J.*, Zhang, Y.*, Zhang, T.*, Ying, X.*, Lu, X., Li, X., Wan, L., Xue, J., Huang, J., Zhen, Y., Zhang, Z., Wu, J.#, Shen, E#. (2025). Structural insights into RNA cleavage by PIWI Argonaute. Nature.",
+      "Wan, L.*, Ge, X.*, Xu, Q.*, Huang, G.*, Yang, T., Campbell, K.P., Yan, Z.#, and Wu, J.# (2024). Structure and assembly of the dystrophin glycoprotein complex. Nature",
+      "Li, Z.*, Li, Z.*, Zhang, Y., Zhou, L., Xu, Q., Li, L., Zeng, L., Xue, J., Niu, H., Zhong, J., Yu, Q., Li, D., Gui, M., Huang, Y., Tu, S., Zhang, Z., Song, C.#, Wu, J.#, and Shen,E.# (2024). Mammalian PIWI-piRNA-target complexes reveal features for broad and efficient target silencing. Nat Struct Mol Biol. doi:10.1038/s41594-024-01287-6.",
+      "Yang, A.*, Liu, S.*, Zhang, Y.*, Chen, J., Fan, Y., Wang, F., Zou, Y., Feng, S., Wu, J.#, and Hu, Q.# (2024). Regulation of RAS palmitoyltransferases by accessory proteins and palmitoylation. Nat Struct Mol Biol. 10.1038/s41594-023-01183-5."
+    ],
+    "email": "wujianping@westlake.edu.cn",
+    "bio": "吴建平博士2012年本科毕业于清华大学，2017年于清华大学获得博士学位。2017年至2019年在普林斯顿大学从事博士后研究。2019年9月全职加入西湖大学生命科学学院。吴建平博士主要从事蛋白结构生物学研究，取得多项突出科研成果，以通讯作者或第一作者在Cell、Nature、Science等期刊发表多篇研究论文。曾获得吴瑞奖（2017）。",
+    "website": "",
+    "lab": "生物结构实验室",
+    "field": "生物学",
+    "chinese_name": "吴建平博士",
+    "english_name": "Jianping Wu，Ph. D."
+  },
+  {
+    "id": 76,
+    "name": "Lianfeng Wu, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/lianfeng-wu-ph.-d..jpeg",
+    "researchAreas": [
+      "实验室的研究致力于探索代谢与衰老相关疾病的发生和发展的分子机理，特别关注生命早期因素对成年健康和寿命的长期影响，以及代谢相关疾病的新型干预措施的研发。主要研究内容包括但不限于：1）探究成年健康与疾病的发育起源及其机制",
+      "2）研究生命早期线粒体稳态对健康与寿命的长远影响及其机制",
+      "3）开发精准营养策略以防治遗传突变引起的疾病。",
+      "1. Luxia Yao, Lei Wang, Runshuai Zhang, Alexander A Soukas*, Lianfeng Wu*. The direct targets of metformin in diabetes and beyond. Trends Endocrinol Metab, 2024, DOI: 10.1016/j.tem.2024.07.017."
+    ],
+    "publications": [
+      "Runshuai Zhang#, Jinan Fang#, Ting Qi#, Shihao Zhu, Luxia Yao, Guicun Fang, Yunsheng Li, Xiao Zang, Weina Xu, Wanyu Hao, Shouye Liu, Dan Yang, Di Chen, Jian Yang*, Xianjue Ma*, Lianfeng Wu*. Maternal aging increases offspring adult body size via transmission of donut-shaped mitochondria. Cell Research, 2023, 33: 821–834 (Featured Article, Cover Story).",
+      "Weixiang Bian#, Hua Jiang#, Luxia Yao, Wanyu Hao, Lianfeng Wu*, Xu Li*. A spatially defined human Notch receptor interaction network reveals Notch intracellular storage and Ataxin-2-mediated fast recycling. Cell Reports, 2023, 42(7): 112819.",
+      "Shenlu Qin, Yihan Wang, Lili Li, Junli Liu, Congmei Xiao, Duo Duan, Wanyu Hao, Chunxia Qin, Jie Chen, Luxia Yao, Runshuai Zhang, Jia You, Ju-Sheng Zheng, Enzhi Shen, Lianfeng Wu*. Early-life vitamin B12 orchestrates lipid peroxidation to ensure reproductive success via SBP-1/SREBP1 in Caenorhabditis elegans. Cell Reports, 2022, 40(12):111381(Featured Article).",
+      "Weixiang Bian, Mengfan Tang, Hua Jiang, Wenyan Xu, Wanyu Hao, Yue Sui, Yingnan Hou, Litong Nie, Huimin Zhang, Chao Wang, Nan Li, Jiadong Wang, Jun Qin, Lianfeng Wu*, Xianjue Ma*, Junjie Chen*, Wenqi Wang*, Xu Li*. Low-density-lipoprotein-receptor-related protein 1 mediates Notch pathway activation. Dev Cell, 2021, 56(20): 2902-2919."
+    ],
+    "email": "wulianfeng at westlake.edu.cn",
+    "bio": "2005年毕业于华中师范大学生物技术专业。同年被保送入中国科学院生物物理所，于2010年获得中国科学院理学博士学位。自2011年，在哈佛大学医学院麻省总医院从事博士后研究，回国前任哈佛医学院医学系讲师。于2017年9月加入浙江西湖高等研究院（西湖大学前身），实验室主要在代谢与衰老领域开展研究。",
+    "website": "",
+    "lab": "代谢与衰老研究实验室",
+    "field": "生物学",
+    "chinese_name": "吴连锋博士",
+    "english_name": "Lianfeng Wu, Ph. D."
+  },
+  {
+    "id": 77,
+    "name": "Xudong Wu,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xudong-wu.png",
+    "researchAreas": [
+      "细胞器稳态实验室"
+    ],
+    "publications": [
+      "Research contributions by Xudong Wu,",
+      "Publications in 生物学"
+    ],
+    "email": "wuxudong@westlake.edu.cn",
+    "bio": "",
+    "website": "https://xudongwu-lab.org/",
+    "lab": "细胞器稳态实验室",
+    "field": "生物学",
+    "chinese_name": "吴旭冬博士",
+    "english_name": "Xudong Wu, Ph.D."
+  },
+  {
+    "id": 78,
+    "name": "Yuchen XIAO,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/yuchen-xiao.jpeg",
+    "researchAreas": [
+      "神经科学与脑科学实验室"
+    ],
+    "publications": [
+      "Research contributions by Yuchen XIAO,",
+      "Publications in 生物学"
+    ],
+    "email": "xiaoyuchen@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "神经科学与脑科学实验室",
+    "field": "生物学",
+    "chinese_name": "肖宇晨博士",
+    "english_name": "Yuchen XIAO, Ph.D."
+  },
+  {
+    "id": 79,
+    "name": "Fangzhou Xiao,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/fangzhou-xiao.jpeg",
+    "researchAreas": [
+      "年开始了在加州理工师从",
+      "John C Doyle (",
+      "道耀，”鲁棒控制领域的活化石“）的博士学习",
+      "年拿到博士学位，博士论文为生物机器设计与制造打造了一个理论基础，可以全局、动态地分析与设计细胞内的代谢网络与生物调控通路"
+    ],
+    "publications": [
+      "Research contributions by Fangzhou Xiao,",
+      "Publications in 计算机科学与技术"
+    ],
+    "email": "xiaofangzhou@westlake.edu.cn",
+    "bio": "",
+    "website": "https://chemaoxfz.github.io/",
+    "lab": "生物机器架构与控制(BMAC)实验室",
+    "field": "计算机科学与技术",
+    "chinese_name": "肖方舟博士",
+    "english_name": "Fangzhou Xiao, Ph.D."
+  },
+  {
+    "id": 80,
+    "name": "Qi Xie,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/qi-xie.png",
+    "researchAreas": [
+      "谢琦课题组长期从事恶性肿瘤的调控机制与转化研究，近年来在癌症表观转录组学与免疫治疗领域取得一系列成果。在癌症表观转录组学方面：开发m⁶A精准编辑工具，被国内外研究者广泛使用（NAR，2021）",
+      "发现新型同义突变，提出“DNA突变-RNA修饰-功能表型”轴，丰富“中心法则”的理论内涵(Cell ,2025)。在免疫治疗方面：革新CAR T设计，以蛋白质设计的结合蛋白替代传统单链抗体（scFv），显著提升CAR T疗效并推进至临床试验(Nature Biomedical Engineering,2024)",
+      "通过CRISPR Screen发现多个增强CAR T效果的新靶点（Cancer Discovery,2021）。担任Cell等知名期刊审稿人，入选国家海外高层次人才引进计划（青年项目）和国家自然科学基金青年科学基金项目（A类）。课题组将继续秉承基础和转化相结合，解析癌症表观转录组和基因组的互作机制，拓展免疫治疗新策略，为癌症精准诊疗提供理论依据和技术支撑。"
+    ],
+    "publications": [
+      "Yiheng Lan*; Zhen Xia*; Qizhe Shao*; Peng Lin; Jinhong Lu; Xiaoying Xiao; Mengyue Zheng; DiChen#; Yanmei Dou#; Qi Xie #; Synonymous mutations promote tumorigenesis by disrupting m6A-dependent mRNA metabolism, Cell, 188 (7), 1828-1841",
+      "Zhen Xia*; Qihan Jin*; Zhilin Long; Yexuan He; Fuyi Liu; Chengfang Sun; Jinyang Liao; Chun Wang; Chentong Wang; Jian Zheng; Weixi Zhao; Tianxin Zhang; Jeremy N.Rich; Yongdeng Zhang; Longxing Cao#; Qi Xie #; Targeting overexpressed antigens in glioblastoma via CAR T cells withcomputationally designed high-affinity protein binders, Nature Biomedical Engineering, 2024，8 (12), 1634-1650",
+      "Dongrui Wang*; Briana C. Prager*; Ryan C. Gimple; Brenda Aguilar; Darya Alizadeh; HongzhenTang; Deguan Lv; Renate Starr; Alfonso Brito; Qiulian Wu; Leo J. Y. Kim; Zhixin Qiu; Peng Lin;Michael H. Lorenzini; Behnam Badie; Stephen J. Forman; Qi Xie#; Christine E. Brown#; Jeremy N. Rich#; CRISPR Screening of CAR T Cells and Cancer Stem Cells Reveals Critical Dependencies for Cell-Based Therapies, Cancer Discovery, 2021, 11(5): 1192-1211",
+      "Peng Lin*; Wenyan Chen*; Zhilin Long; Jichuan Yu; Jiayao Yang; Zhen Xia; Qiulian Wu; Xinyu Min; Jing Tang; Ya Cui; Fuyi Liu; Chun Wang; Jian Zheng; Wei Li; Jeremy N. Rich#; Lei Li#; Qi Xie#; RBBP6 maintains glioblastoma stem cells through CPSF3-dependent alternative polyadenylation, Cell Discovery, 2024, 10(1)"
+    ],
+    "email": "xieqi@westlake.edu.cn",
+    "bio": "谢琦（1984-），博士，浙江台州人。2007年本科毕业于中国农业大学生物学院，2012年于中国科学院生物物理研究所获得博士学位。2013-2019年在美国克里夫兰医学中心（Cleveland Clinic）和加州大学圣地亚哥分校（University of California San Diego，UCSD）从事博士后和助理项目科学家（Assistant Project Scientist）研究工作。谢琦博士于2019年8月全职加入西湖大学生命科学学院，担任研究员、助理教授（独立PI），博士生导师，2025年晋升为长聘副教授（Tenured Associate Professor）。",
+    "website": "http://xieqi.lab.westlake.edu.cn",
+    "lab": "肿瘤调控机制和免疫治疗实验室",
+    "field": "生物学",
+    "chinese_name": "谢琦博士",
+    "english_name": "Qi Xie, Ph.D."
+  },
+  {
+    "id": 81,
+    "name": "Mingqi Xie,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/mingqi-xie.jpeg",
+    "researchAreas": [
+      "生物系统工程实验室"
+    ],
+    "publications": [
+      "*: co-first author 1.Bai, P., Liu, Y., Xue, S., Charpin-El Hamri, G., Saxena, P., Ye, H.,Xie, M., and Fussenegger, M. A fully human transgene switch to regulate therapeutic protein production by cooling sensation.Nature Medicine(2019)25, 1266-",
+      "2.Xie, M.and Fussenegger, M. Designing cell function: assembly of synthetic gene circuits for cell-biology applications.Nature Reviews Molecular Cell Biology(2018)19, 507-",
+      "3.Xie, M., Ye, H., Wang, H., Charpin-El Hamri, G., Lormeau, C., Saxena, P., Stelling, J. and Fussenegger, M. β-cell-mimetic designer cells provide closed-loop glycemic control.Science(2016)354, 1296-",
+      "4.Xie, M., Ye, H., Charpin El-Hamri, G. and Fussenegger, M. Antagonistic control of a dual-input mammalian gene switch by food additives.Nucleic acids research(2014)42, e"
+    ],
+    "email": "xiemingqi@westlake.edu.cn",
+    "bio": "解明岐（1987- ），博士，师从著名哺乳动物合成生物学大师Martin Fussenegger教授。解明岐博士成长于德国，在海外完成其所有学业，精通德、中、英、法等多国语言，并于2017年在瑞士苏黎世联邦理工大学（ETH Zürich）获得博士学位。解明岐博士长期从事合成生物学和代谢疾病治疗相关领域研究，主要涉及基因调控、细胞工程和细胞治疗等多个研究方向，并作为项目负责人或科研骨干主持/参与多个欧盟科研课题。解明岐博士于2019年8月全职加入了西湖大学生命科学学院，担任研究员、助理教授（独立PI）一职，成立生物系统工程实验室，将继续从事合成生物学和细胞治疗相关研究。自2022年2月起，任西湖",
+    "website": "",
+    "lab": "生物系统工程实验室",
+    "field": "生物学",
+    "chinese_name": "解明岐博士",
+    "english_name": "Mingqi Xie, Ph.D."
+  },
+  {
+    "id": 82,
+    "name": "Heping Xu, Ph. D.",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/heping-xu-ph.-d..jpeg",
+    "researchAreas": [
+      "免疫细胞的正常活化与分化是维持机体健康，抵御感染、过敏和癌症等疾病的必要条件",
+      "徐和平博士在调节免疫细胞分化与功能的内在分子机制与外在组织微环境方向做出了多项原创性的成果",
+      "目前实验室的主要研究兴趣在于探究免疫细胞与组织微环境的互作机制与网络，重点关注脑膜、肠道等屏障组织中代谢以及神经系统信号对免疫稳态和炎症反应的调节作用，以期为实现具有组织器官特异性靶向的精准免疫治疗奠定基础",
+      "(*co-first author; #corresponding author)"
+    ],
+    "publications": [
+      "Xu, H., Li, X., Liu, D., Li, J., Zhang, X., Chen, X., Hou, S., Peng, L., Xu, C., Liu, W., Zhang, L. & Qi, H. Follicular T-helper cell recruitment governed by bystander B cells and ICOS-driven motility. Nature 496, 523-527 (2013).",
+      "Liu, D.*, Xu, H.*, Shih, C., Wan, Z., Ma, X., Ma, W., Luo, D. & Qi, H. T-B-cell entanglement and ICOSL-driven feed-forward regulation of germinal centre reaction. Nature 517, 214-218 (2015).",
+      "Xu, H.*#, Ding, J.*, Porter, C.B.M., Wallrapp, A., Tabaka, M., Ma, S., Fu, S., Guo, X., Riesenfeld, S.J., Su, C., Dionne, D., Nguyen, L.T., Lefkovith, A., Ashenberg, O., Burkett, P.R., Shi, H.N., Rozenblatt-Rosen, O., Graham, D.B., Kuchroo, V.K., Regev, A.# & Xavier, R.J.# Transcriptional Atlas of Intestinal Immune Cells Reveals that Neuropeptide alpha-CGRP Modulates Group 2 Innate Lymphoid Cell Responses. Immunity 51, 696-708 e699 (2019).",
+      "Chen, D.*, Wang, Y.*, Manakkat Vijay, G.K.*, Fu, S., Nash, C.W., Xu, D., He, D., Salomonis, N., Singh, H.# & Xu, H.# Coupled analysis of transcriptome and BCR mutations reveals role of OXPHOS in affinity maturation. Nature Immunology 22, 904-913 (2021)."
+    ],
+    "email": "xuheping@westlake.edu.cn",
+    "bio": "徐和平，2014年于清华大学医学院免疫学研究所获得博士学位；2014-2019年先后在美国辛辛那提儿童医学研究中心以及哈佛-麻省理工Broad 研究所开展博士后研究工作。2019年初入职西湖大学任研究员，研究方向为系统免疫学与免疫生理学。",
+    "website": "",
+    "lab": "系统免疫学实验室",
+    "field": "生物学",
+    "chinese_name": "徐和平博士",
+    "english_name": "Heping Xu, Ph. D."
+  },
+  {
+    "id": 83,
+    "name": "Jingwei XU,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/jingwei-xu.jpeg",
+    "researchAreas": [
+      "多尺度成像实验室"
+    ],
+    "publications": [
+      "Research contributions by Jingwei XU,",
+      "Publications in 生物学"
+    ],
+    "email": "jingwei.xu@westlake.edu.cn",
+    "bio": "",
+    "website": "https://jingweixulab.com/",
+    "lab": "多尺度成像实验室",
+    "field": "生物学",
+    "chinese_name": "许靖蔚博士",
+    "english_name": "Jingwei XU, Ph.D."
+  },
+  {
+    "id": 84,
+    "name": "Tian XU, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/tian-xu-ph.-d..jpeg",
+    "researchAreas": [
+      "许田教授主要开展生长调控领域和遗传学方法的研究，为生长调控领域的创始人之一，该领域的重要调控基因和信号转导通道均为其实验室首先发现，为发育和疾病提供新理论和机理，为癌症和十多种罕见病诊断和二十多种药物的研发作出贡献",
+      "拥有几十项国际专利，哺乳动物转座子和镶嵌遗传分析等多项发明为全世界广为应用，并成功产业化",
+      "2002-2018年担任罗斯伯格研究所/孵化器科学委员会主席，富有成效地推动了生物科技产业化，多家科技公司的创始人和顾问",
+      "曾长期担任Cell、Annual Review of Genetics、Molecular Cancer Research、iBiology、The International Journal of Biological Sciences等杂志编委，Disease Models and Mechanisms创刊编委"
+    ],
+    "publications": [
+      "Chabu C, Li DM, Xu T*. EGFR/ARF6 regulation of Hh signalling stimulates oncogenic Ras tumour overgrowth. Nature Communications 2017,8: 14688",
+      "Pastor-Pareja JC & Xu T*. Shaping cells and organs in Drosophila by opposing roles of fat body-secreted Collagen IV and Perlecan. Development Cell 2011, 21(2):245-56.",
+      "and scribbled clones induces tumour growth and invasion. Nature 2010, 463(7280): 545-U165"
+    ],
+    "email": "xutian@westlake.edu.cn",
+    "bio": "许田， 1982年复旦大学学士，1990年耶鲁大学博士 , 1990-1993年加州大学伯克利分校博士后。1993-2018年历任耶鲁大学遗传学和神经生物学助理教授、副教授、终身教授、C.N.H. Long讲席教授，2003-2018年任耶鲁大学遗传学系副系主任，2001-2013年任耶鲁大学校长顾问。1997-2018年任霍华德休斯医学研究院研究员。2018年加入西湖大学，任遗传学讲席教授。2018年至2024年任西湖大学创校副校长。国务院侨办专家咨询委员会委员、海协会理事、美国科学促进会成员（AAAS Fellow）。曾任华人生物学家协会主席。曾获美国优秀博士后奖（Whitney）、优秀青",
+    "website": "",
+    "lab": "生长调控与转化研究实验室",
+    "field": "生物学",
+    "chinese_name": "许田博士",
+    "english_name": "Tian XU, Ph. D."
+  },
+  {
+    "id": 85,
+    "name": "Zhenjie Xu,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/zhenjie-xu.jpeg",
+    "researchAreas": [
+      "癌症病灶的转移是导致乳腺癌患者死亡的最主要原因",
+      "传统的“以肿瘤细胞为中心”的癌症观念，忽略了恶性细胞所处微环境的重要作用",
+      "随着肿瘤的进展，癌细胞所在的特异化微环境通过持续的旁分泌信号调控，进一步促进肿瘤的生长与转移，最终演变为致命性疾病",
+      "该微环境主要由基质中的多种成分共同调控，基质微环境作为一个高度动态且有序的生态系统，不仅为肿瘤结构提供支撑，还通过与癌细胞的密切相互作用，诱发慢性炎症、免疫抑制和促进血管生成，从而加速癌细胞的转移"
+    ],
+    "publications": [
+      "metabolic adaptations to evade immune surveillance, Nature Communication, 2025, In press",
+      "T Shida, JG Cueva, Zhenjie Xu et al. The major α-tubulin K40 acetyltransferase αTAT1 promotes rapid ciliogenesis and efficient mechanosensation Proceedings of the National Academy of Sciences 2010, 107 (50), 21517-21522",
+      "Zhenjie Xu, Ogawa, H, T. Fukagawa, Samejima,K, Earnshaw,W. INCENP–Aurora B Interactions Modulate Kinase Activity and Chromosome Passenger Complex Localization. Journal of Cell Biology, 2009,Nov.29.190-09.",
+      "Zhenjie Xu, P. Vargerelli, Samejima,K, Ogawa, H , Earnshaw, W. A Gradient of Increasing Aurora B Activity is Required for Cells to Execute Mitosis."
+    ],
+    "email": "xuzhenjie@westlake.edu.cn",
+    "bio": "许圳杰博士长期从事细胞生物学和肿瘤生物学研究。其研究领域主要集中在探索乳腺癌发生及转移的分子机理。博士毕业于爱丁堡大学维康基金细胞生物学中心，博士后阶段的研究工作同时在美国斯坦福大学与加州大学旧金山分校（UCSF）进行。在英国曾获得知名的Wellcome Trust博士生全额奖学金和由英国政府颁发予优秀海外留学生的ORS奖学金。在美国留学期间，曾获得美国CDMRP乳腺癌研究基金突破性研究学者奖，美国国家癌症研究所国家癌症研究奖以及斯坦福大学医学院院长奖学金和加州大学旧金山分校科研奖励等荣誉。",
+    "website": "",
+    "lab": "肿瘤生物学实验室",
+    "field": "生物学",
+    "chinese_name": "许圳杰博士",
+    "english_name": "Zhenjie Xu, Ph.D."
+  },
+  {
+    "id": 86,
+    "name": "Zhen Yan，Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/zhen-yanph.-d..png",
+    "researchAreas": [
+      "光合作用直接或间接地维系着地球上几乎所有的生命",
+      "叶绿体，作为光合作用的“工厂”，其角色远不止于此，它还深度参与脂肪酸合成、氨基酸合成以及免疫反应等关键生理活动",
+      "这些生命过程的主力军，正是叶绿体中大约3000种蛋白质",
+      "值得注意的是，其中95%的蛋白质并非由叶绿体自身编码，而是由细胞核编码后，需转运至叶绿体发挥其功能"
+    ],
+    "publications": [
+      "Research contributions by Zhen Yan，Ph. D.",
+      "Publications in 生物学"
+    ],
+    "email": "yanzhen@westlake.edu.cn",
+    "bio": "闫浈，2011年于南京大学获得学士学位；2016年于清华大学获得理学博士学位。先后在清华大学、普林斯顿大学进行博士后研究，获得American Heart Association美国心脏协会博士后奖学金支持。2019年秋加入西湖大学，任Principal Investigator。闫浈博士长期从事跨膜运输蛋白的结构与功能研究，并取得了多项重要成果。以第一作者或通讯作者在Cell、Nature、Science等期刊发表多篇研究文章。曾获Dimitris N. Chorafas Prize瑞士青年研究奖（全球30名）。",
+    "website": "",
+    "lab": "膜蛋白结构与功能实验室",
+    "field": "生物学",
+    "chinese_name": "闫浈博士",
+    "english_name": "Zhen Yan，Ph. D."
+  },
+  {
+    "id": 87,
+    "name": "Dan Yang,",
+    "title": "Professor",
+    "department": "School of Science",
+    "photo": "/images/faculty/dan-yang.png",
+    "researchAreas": [
+      "化学生物学与分子医学实验室"
+    ],
+    "publications": [
+      "Research contributions by Dan Yang,",
+      "Publications in 生物学"
+    ],
+    "email": "yangdan@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "化学生物学与分子医学实验室",
+    "field": "生物学",
+    "chinese_name": "杨丹博士",
+    "english_name": "Dan Yang, Ph.D."
+  },
+  {
+    "id": 88,
+    "name": "Tao Yang,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/tao-yang.png",
+    "researchAreas": [
+      "药物成瘾的神经环路机制",
+      "学习与记忆的神经编码机制",
+      "药物成瘾和学习记忆的神经信号计算模型。"
+    ],
+    "publications": [
+      "Research contributions by Tao Yang,",
+      "Publications in 生物学"
+    ],
+    "email": "tyang@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "系统神经科学与生物医学光子学实验室",
+    "field": "生物学",
+    "chinese_name": "杨涛博士",
+    "english_name": "Tao Yang, Ph.D."
+  },
+  {
+    "id": 89,
+    "name": "Jian Yang,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/jian-yang.jpeg",
+    "researchAreas": [
+      "统计遗传学实验室"
+    ],
+    "publications": [
+      "Research contributions by Jian Yang,",
+      "Publications in 生物学"
+    ],
+    "email": "jian.yang@westlake.edu.cn",
+    "bio": "",
+    "website": "https://yanglab.westlake.edu.cn",
+    "lab": "统计遗传学实验室",
+    "field": "生物学",
+    "chinese_name": "杨剑博士",
+    "english_name": "Jian Yang, Ph.D."
+  },
+  {
+    "id": 90,
+    "name": "Peiguo Yang,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/peiguo-yang.jpeg",
+    "researchAreas": [
+      "一、液-液相分离与生物分子凝聚体",
+      "细胞的区域化(compartmentalization）是细胞的一个典型特征。典型的有膜细胞器包括线粒体，溶酶体等",
+      "各类RNP颗粒是广泛存在于细胞内的一大类生物分子凝聚体，其中，应激颗粒作为一类典型的无膜细胞器，具有广泛的生物学意义。先前的工作阐述了应激颗粒组装的关键蛋白及其相分离机制，而且建立了一套研究分子凝聚体的指导框架（Cell, 2020",
+      "Cell Rep, 2024）。应激颗粒在细胞胁迫应激和肿瘤、神经退行疾病中有密切联系，实验室将继续就应激颗粒在各种生理及病例情况的形成机制和功能展开研究。"
+    ],
+    "publications": [
+      "Qi Chen, Peiguo Yang#. Coiled-coil-domain-mediated TRIM E3 protein condensation modulates enzymatic activity and functional specificity. Cell Rep. 2025; 44(6):115766.",
+      "Zhiying Yao, Ziqiu Wang, Peiguo Yang#. The G3BP1 RNP complex at focal adhesion tunes cell migration. Trends Cell Biol. 2025; 35(3):180-182.",
+      "Qi Chen, Xiaoxin Chen, Peiguo Yang#. Proteasomes safeguard the plant stress granule homeostasis. Mol Cell. 2024; 84(17): 3169-3170.",
+      "Zhiying Yao, Yi Liu, Qi Chen, Xiaoxin Chen, Zhenshuo Zhu, Sha Song, Xianjue Ma, Peiguo Yang#. The divergent effects of G3BP orthologs on human stress granule assembly imply a centric role for the core protein interaction network. Cell Rep. 2024; 43(8):114617."
+    ],
+    "email": "yangpeiguo@westlake.edu.cn",
+    "bio": "杨培国，吉林省临江市人，西湖大学生命科学学院研究员，博士生导师。2007毕业于北京师范大学，获得学士学位。2012年获得北京师范大学与北京生命科学研究所联合培养生物化学与分子生物学博士学位。2012-2020年先后于中国科学院生物物理研究所、哈佛医学院及St. Jude儿童医院从事博士后研究。2020年9月加入西湖大学生命科学学院，组建相分离与生物分子凝聚体实验室。",
+    "website": "",
+    "lab": "相分离与生物分子凝聚体实验室",
+    "field": "生物学",
+    "chinese_name": "杨培国博士",
+    "english_name": "Peiguo Yang, Ph.D."
+  },
+  {
+    "id": 91,
+    "name": "Yifan Yang, Ph. D.",
+    "title": "Professor",
+    "department": "School of Science",
+    "photo": "/images/faculty/yifan-yang-ph.-d..png",
+    "researchAreas": [
+      "系统衰老实验室"
+    ],
+    "publications": [
+      "Research contributions by Yifan Yang, Ph. D.",
+      "Publications in 物理学"
+    ],
+    "email": "yangyifan@westlake.edu.cn",
+    "bio": "",
+    "website": "https://yifanlab.org/",
+    "lab": "系统衰老实验室",
+    "field": "物理学",
+    "chinese_name": "杨一帆博士",
+    "english_name": "Yifan Yang, Ph. D."
+  },
+  {
+    "id": 92,
+    "name": "Hongtao Yu, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/hongtao-yu-ph.-d..jpeg",
+    "researchAreas": [
+      "用小鼠遗传学方法研究纺锤体检查点蛋白的生理功能",
+      "利用冷冻电镜测定黏连蛋白的多种构象结构",
+      "运用小鼠遗传学方法，对黏连蛋白在肿瘤发生、发展和抑制中的作用进行研究。 总之，于洪涛实验室结合细胞生物学、生物化学、生物物理学和遗传学等方法，旨在生物体、细胞、分子和原子水平上研究基因组稳定性，在更深层面上理解基因组不稳定性引发人类疾病的机制，从而寻找治疗这些疾病的新药物靶点和方法。"
+    ],
+    "publications": [
+      "Kinetochore attachment sensed by competitive Mps1 and microtubule binding to Ndc80C.Science348, 1260-",
+      "Structural basis of cohesin cleavage by separase.Nature532, 131-",
+      "Mitotic checkpoint regulators control insulin signaling and metabolic homeostasis.Cell166, 567-",
+      "Human cohesin compacts DNA by loop extrusion. Science366, 1345-1349."
+    ],
+    "email": "yuhongtao@westlake.edu.cn",
+    "bio": "于洪涛博士1990年毕业于北京大学化学系；1995年获美国哈佛大学博士学位；1995–1999年在美国哈佛大学医学院从事博士后研究；1999–2019年历任美国得克萨斯大学西南医学中心药学系助理教授、副教授、教授、Serena S. Simmons讲席教授；2008–2019年兼任美国霍华德休斯研究所（HHMI）研究员；2012年，当选美国科学促进会会士（AAAS Fellow）；2019年12月，全职到西湖大学工作，任细胞生物学讲席教授、生命科学学院院长，2020年7月，兼任生命科学和生物医学浙江省实验室（西湖实验室）主任。",
+    "website": "",
+    "lab": "细胞生物学实验室",
+    "field": "生物学",
+    "chinese_name": "于洪涛博士",
+    "english_name": "Hongtao Yu, Ph. D."
+  },
+  {
+    "id": 93,
+    "name": "Xiaochun Yu, M.D. Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xiaochun-yu-m.d.-ph.-d..png",
+    "researchAreas": [
+      "基因组不稳定性和癌症发生发展实验室"
+    ],
+    "publications": [
+      "Research contributions by Xiaochun Yu, M.D. Ph. D.",
+      "Publications in 生物学"
+    ],
+    "email": "yuxiaochun@westlake.edu.cn",
+    "bio": "",
+    "website": "https://yuxiaochun.lab.westlake.edu.cn",
+    "lab": "基因组不稳定性和癌症发生发展实验室",
+    "field": "生物学",
+    "chinese_name": "俞晓春博士",
+    "english_name": "Xiaochun Yu, M.D. Ph. D."
+  },
+  {
+    "id": 94,
+    "name": "Xiaojie Yu,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/xiaojie-yu.jpeg",
+    "researchAreas": [
+      "抗体所引起的相关耐药性机制来理解并解决这种差异",
+      "为范例，结合抗体工程、小鼠肿瘤模型和生物信息学去详细剖析肿瘤微环境中的免疫特征，并寻找与治疗耐药性相关的生物标志物",
+      "实验中得到的机制见解将被用于设计新的联合疗法，包括与其他靶向抗体和小分子联用",
+      "工程去改进直接靶向抗体和"
+    ],
+    "publications": [
+      "Research contributions by Xiaojie Yu,",
+      "Publications in 生物学"
+    ],
+    "email": "yuxiaojie@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "抗体工程与癌症免疫治疗实验室",
+    "field": "生物学",
+    "chinese_name": "俞晓杰博士",
+    "english_name": "Xiaojie Yu, Ph.D."
+  },
+  {
+    "id": 95,
+    "name": "Luping Yin,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/luping-yin.jpeg",
+    "researchAreas": [
+      "，性行为的单脑区与多脑区环路基础",
+      "，性行为的多感官输入整合机制",
+      "，性行为与其它社交行为随生殖周期的互相转变机制",
+      "，性障碍疾病中的病理机制和治疗策略"
+    ],
+    "publications": [
+      "Research contributions by Luping Yin,",
+      "Publications in 生物学"
+    ],
+    "email": "yinluping@westlake.edu.cn",
+    "bio": "",
+    "website": "https://lupingyin.lab.westlake.edu.cn/",
+    "lab": "生殖与神经内分泌实验室",
+    "field": "生物学",
+    "chinese_name": "尹璐萍博士",
+    "english_name": "Luping Yin, Ph.D."
+  },
+  {
+    "id": 96,
+    "name": "Bing Zhang,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/bing-zhang.png",
+    "researchAreas": [
+      "1. 外周组织再生与免疫活动的神经调控： 我们探讨神经系统如何感知并调控外周组织的再生过程，研究外周组织受损信号通过神经通路的传递机制，以及神经系统在干细胞激活和器官组织稳态维持中的生物学基础",
+      "2. 复杂器官中的疾病机制解析： 通过研究复杂器官（如皮肤）内的细胞互作机制，我们旨在揭示各类再生疾病和自身免疫疾病的致病机制，同时探索新型干预方法和更有效的治疗方案",
+      "3. 干细胞和微环境细胞行为的精确控制： 利用单细胞多组学、空间组学数据以及人工智能技术，我们深入研究在稳态、衰老与疾病背景下复杂器官中不同细胞的行为调控模式",
+      "我们的目标是开发精准控制干细胞及其微环境中细胞活动的方法，为促进组织再生、延缓衰老及治疗各类再生疾病开辟新的方向"
+    ],
+    "publications": [
+      "Intermittent fasting triggers interorgan communication to suppress hair follicle regeneration. Cell, doi.org/10.1016/j.cell.2024.11.004.",
+      "Local and systemic mechanisms that control the hair follicle stem cell niche. Nature Reviews Molecular Cell Biology (#Co-corresponding author), doi.org/10.1038/s41580-023-00662-3.",
+      "Hyperactivation of Sympathetic Nerves Drives Melanocyte Stem Cell Depletion. Nature, doi.org/10.1038/s41586-020-1935-3.",
+      "Hair Follicles’ Transit Amplifying Cells Govern Concurrent Dermal Adipocyte Production through Sonic Hedgehog. Genes and Development (*Co-first author), doi.org/10.1101/gad.285429.116."
+    ],
+    "email": "zhangbing@westlake.edu.cn",
+    "bio": "张兵博士在山东大学和美国凯斯西储大学分别获得学士及博士学位，随后在哈佛大学干细胞与再生生物学系进行博士后研究，专注于哺乳动物皮肤中成体干细胞的行为调控及组织再生机制。其发现的交感神经与色素干细胞之间的“神经-干细胞互作”机制于2020年被《Nature》评为十大科学发现之一。张兵博士曾获哈佛大学杰出教学奖及Charles A. King Trust博士后奖金。目前，研究团队聚焦于探索组织再生、免疫防御与神经活动之间的相互关系，以及这些系统互作导致的多种疾病机制。",
+    "website": "https://zhang.lab.westlake.edu.cn/",
+    "lab": "干细胞与再生生物学实验室",
+    "field": "生物学",
+    "chinese_name": "张兵博士",
+    "english_name": "Bing Zhang, Ph.D."
+  },
+  {
+    "id": 97,
+    "name": "Kai ZHANG,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/kai-zhang.jpeg",
+    "researchAreas": [
+      "计算与调控基因组学实验室"
+    ],
+    "publications": [
+      "Research contributions by Kai ZHANG,",
+      "Publications in 生物学"
+    ],
+    "email": "zhangkai33@westlake.edu.cn",
+    "bio": "",
+    "website": "https://lab.kaizhang.org",
+    "lab": "计算与调控基因组学实验室",
+    "field": "生物学",
+    "chinese_name": "张垲博士",
+    "english_name": "Kai ZHANG, Ph.D."
+  },
+  {
+    "id": 98,
+    "name": "Yanxiao ZHANG,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/yanxiao-zhang.png",
+    "researchAreas": [
+      "计算与功能基因组学实验室"
+    ],
+    "publications": [
+      "Research contributions by Yanxiao ZHANG,",
+      "Publications in 生物学"
+    ],
+    "email": "zhangyanxiao@westlake.edu.cn",
+    "bio": "",
+    "website": "https://zhangyxlab.github.io/",
+    "lab": "计算与功能基因组学实验室",
+    "field": "生物学",
+    "chinese_name": "张延晓博士",
+    "english_name": "Yanxiao ZHANG, Ph.D."
+  },
+  {
+    "id": 99,
+    "name": "Yongdeng Zhang,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/yongdeng-zhang.jpeg",
+    "researchAreas": [
+      "光学显微镜的发展是生命科学研究的基石",
+      "然而，传统光学显微镜受制于阿贝衍射极限，其分辨率无法满足在分子层面解析细胞精细结构与动态过程的需求",
+      "超分辨荧光成像技术的出现，革命性地突破了这一物理屏障，使得在纳米尺度对细胞进行原位、精确定量研究成为可能",
+      "这为揭示复杂生命过程的分子机制、探究重大疾病的致病机理提供了前所未有的强大工具"
+    ],
+    "publications": [
+      "Wang, Q.*, Zheng, B.*, Yu, Z., Zhan, Y., Dai, Q., Wang, X., Li, S., Qiao, Y., Chen, L., Yu, X., Lin, Y. & Zhang, Y.# 4Pi-SIMFLUX: 4Pi single-molecule localization microscopy with structured illumination. Nature Methods, in press (2025).",
+      "Ouyang, Z.*, Wang, Q.*, Li, X.*, Dai, Q., Tang, M., Shao, L., Gou, W., Yu, Z., Chen, Y., Zheng, B., Chen, L., Ping, C., Bi, X., Xiao, B., Yu, X., Liu, C., Chen, L.#, Fan, J.#, Huang, X.# & Zhang, Y.# Elucidating subcellular architecture and dynamics at isotropic 100-nm resolution with 4Pi-SIM. Nature Methods 22, 335-347 (2025). doi: 10.1038/s41592-024-02515-z",
+      "Zhang, Y.*, Schroeder, L.K.*, Lessard, M.D., Kidd, P., Chung, J., Song, Y., Benedetti, L., Li, Y., Ries, J., Grimm, J.B., Lavis, L.D., De Camilli, P., Rothman, J.E., Baddeley, D. & Bewersdorf, J.# Nanoscale subcellular architecture revealed by multicolor three-dimensional salvaged fluorescence imaging. Nature Methods 17, 225-231 (2020). doi: 10.1038/s41592-019-0676-4",
+      "Zhang, Y.*, Lara-Tejero, M.*, Bewersdorf, J.# & Galan, J.E.# Visualization and characterization of individual type III protein secretion machines in live bacteria. PNAS 114, 6098-6103 (2017). doi: 10.1073/pnas.1705823114"
+    ],
+    "email": "zhangyongdeng@westlake.edu.cn",
+    "bio": "章永登博士于2008年毕业于中南大学生物医学工程专业，2013年获得华中科技大学（中国科学院生物物理研究所联合培养）生物物理学博士学位。2014-2020年在美国耶鲁大学从事博士后研究。2020年10月加入西湖大学生命科学学院任特聘研究员，研究方向为超分辨荧光显微成像技术的开发与生物学应用。",
+    "website": "https://nanoscopy.wixsite.com/zhanglab",
+    "lab": "超分辨率荧光显微成像实验室",
+    "field": "生物学",
+    "chinese_name": "章永登博士",
+    "english_name": "Yongdeng Zhang, Ph.D."
+  },
+  {
+    "id": 100,
+    "name": "Zeli Zhang,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/zeli-zhang.jpeg",
+    "researchAreas": [
+      "疫苗免疫与感染性疾病实验室"
+    ],
+    "publications": [
+      "Research contributions by Zeli Zhang,",
+      "Publications in 生物学"
+    ],
+    "email": "zhangzeli@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "疫苗免疫与感染性疾病实验室",
+    "field": "生物学",
+    "chinese_name": "张泽力博士",
+    "english_name": "Zeli Zhang, Ph.D."
+  },
+  {
+    "id": 101,
+    "name": "Ying Zhen, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/ying-zhen-ph.-d..png",
+    "researchAreas": [
+      "演化生态基因组实验室"
+    ],
+    "publications": [
+      "Research contributions by Ying Zhen, Ph. D.",
+      "Publications in 生物学"
+    ],
+    "email": "zhenying@westlake.edu.cn",
+    "bio": "",
+    "website": "http://www.zhen-lab.com",
+    "lab": "演化生态基因组实验室",
+    "field": "生物学",
+    "chinese_name": "甄莹博士",
+    "english_name": "Ying Zhen, Ph. D."
+  },
+  {
+    "id": 102,
+    "name": "Jia Zheng, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/jia-zheng-ph.-d..png",
+    "researchAreas": [
+      "分子演化与蛋白质工程实验室"
+    ],
+    "publications": [
+      "Research contributions by Jia Zheng, Ph. D.",
+      "Publications in 生物学"
+    ],
+    "email": "zhengjia@westlake.edu.cn",
+    "bio": "",
+    "website": "https://mee.lab.westlake.edu.cn/",
+    "lab": "分子演化与蛋白质工程实验室",
+    "field": "生物学",
+    "chinese_name": "郑甲博士",
+    "english_name": "Jia Zheng, Ph. D."
+  },
+  {
+    "id": 103,
+    "name": "Ju-Sheng Zheng, Ph. D.",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/ju-sheng-zheng-ph.-d..jpeg",
+    "researchAreas": [
+      "- 从膳食营养-肠道微生态-人类遗传变异三者的相互作用角度，结合可穿戴设备和新型实验设计，研究人体对食物营养的差异化应答及相关机理，致力于开发基于个性化营养的疾病防治新策略（如n-of-1试验、营养基因组学等）",
+      "- 在传统营养流行病学研究的基础上，解析膳食模式、食物或营养素等对疾病影响的多组学机制，揭示营养与疾病关联背后的“黑箱”，实现精准疾病防治",
+      "（2）计算医学与分子流行病学：",
+      "- 围绕人群队列的多组学生物大数据（营养标记物、肠道微生物组、代谢组、蛋白质组、基因组、影像组等），结合人工智能算法，揭示衰老及相关慢病的致病机制、干预靶点及生物标记物"
+    ],
+    "publications": [
+      "Cheng C, Xu F, Pan XF, Wang C, Fan J, Yang Y, Liu Y, Sun L, Liu X, Xu Y, Zhou Y, Xiao C, Gou W, Miao Z, Yuan J, Shen L, Fu Y, Sun X, Chen Y*, Pan A*, Zhou D*, Zheng JS*. Genetic mapping of serum metabolome to chronic diseases among Han Chinese. Cell Genomics 2025, 5:",
+      "Gou W, Wang H, Su C, Fu Y, Wang X, Gao C, Shuai M, Miao Z, Zhang J, Jia X, Du W, Zhang K, Zhang B*, Zheng JS*. The temporal dynamics of the gut mycobiome and its association with cardiometabolic health in a nationwide cohort of 12,641 Chinese adults. Cell Rep Med 2024, 5(10):101775."
+    ],
+    "email": "zhengjusheng@westlake.edu.cn",
+    "bio": "郑钜圣，西湖大学医学院/生命科学学院研究员。2009年毕业于宁波大学，获得学士学位；2014年毕业于浙江大学，获得博士学位，从事营养流行病学研究；2011-2012年，作为联合培养博士生，在美国塔夫茨大学人类老年营养研究中心从事营养遗传学研究；2015年-2018年在英国剑桥大学临床医学院从事遗传流行病学和营养学博士后研究工作，欧盟玛丽居里学者（Marie Skłodowska-Curie Individual Fellow）。2018年加入西湖大学，担任独立课题组负责人（PI）、特聘研究员、博士生导师，2024年获得西湖大学长聘教职。郑钜圣团队致力于精准营养、肠道微生物组与计算医学等领域的跨",
+    "website": "http://zheng.lab.westlake.edu.cn/",
+    "lab": "精准营养与计算医学实验室",
+    "field": "生物学",
+    "chinese_name": "郑钜圣博士",
+    "english_name": "Ju-Sheng Zheng, Ph. D."
+  },
+  {
+    "id": 104,
+    "name": "Qiang Zhou, Ph. D.",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/qiang-zhou-ph.-d..jpeg",
+    "researchAreas": [
+      "在新冠病毒入侵细胞机制的研究方面，解析了新冠病毒细胞表面受体ACE2的全长三维结构以及全长ACE2分子与新冠病毒S蛋白的受体结合结构域复合物的三维结构，揭示了新冠病毒入侵人体第一刻的情形，有助于理解新冠病毒结合细胞受体和入侵细胞的机制，同时也为开发针对性的药物、抗体和疫苗提供了结构基础",
+      "该项工作于2020年3月做为封面文章发表在Science杂志上",
+      "之后又与陈薇院士合作，解析了新冠病毒S蛋白与高效中和抗体4A8的三维结构",
+      "在此结构中，高效中和抗体4A8结合在S蛋白的NTD结构域"
+    ],
+    "publications": [
+      "Xiangyang Chi#, Renhong Yan#, Jun Zhang#, Guanying Zhang, Yuanyuan Zhang, Meng Hao, Zhe Zhang, Pengfei Fan, Yunzhu Dong, Yilong Yang, Zhengshan Chen, Yingying Guo, Jinlong Zhang, Yaning Li, Xiaohong Song, Yi Chen, Lu Xia, Ling Fu, Lihua Hou, Junjie Xu, Changming Yu, Jianmin Li*, Qiang Zhou*, Wei Chen*. A neutralizing human antibody binds to the N-terminal domain of the Spike protein of SARS-CoV-2, Science, 2020, 369(6504): 650-655.",
+      "Renghong Yan#, Xin Zhao#, Jianlin Lei, Qiang Zhou*. Structure of the human LAT1-4F2hc heteromeric amino acid transporter complex. Nature. 2019,568(7750):127-130.",
+      "Renhong Yan#, Ruoke Wang#, Bin Ju#, Jinfang Yu#, Yuanyuan Zhang#, Nan Liu#, Jia Wang, Qi Zhang, Peng Chen, Bing Zhou, Yaning Li, Yaping Shen, Shuyuan Zhang, Long Tian, Yingying Guo, Lu Xia, Xinyue Zhong, Lin Cheng, Xiangyang Ge, Juanjuan Zhao, Hong-Wei Wang, Xinquan Wang, Zheng Zhang*, Linqi Zhang*, Qiang Zhou*. Structural basis for bivalent binding and inhibition of SARS-CoV-2 infection by human potent neutralizing antibodies. Cell Research. 2021 May;31(5):517-",
+      "Ximin Chi#, Xiaorong Li#, Yun Chen#, Yuanyuan Zhang, Qiang Su, Qiang Zhou*. Cryo-EM structures of the full-length human KCC2 and KCC3 cation-chloride cotransporters. Cell Research. 2020 Nov"
+    ],
+    "email": "zhouqiang@westlake.edu.cn",
+    "bio": "周强（1982- ），黑龙江齐齐哈尔人。2000-2004年本科就读于清华大学生命科学学院，获学士学位。2004-2012年博士就读于清华大学生命科学学院，获博士学位。2012年-2015年在清华大学生命科学学院从事博士后研究工作。2015年至2018年在清华大学医学院任副研究员。2018年加入西湖大学生命科学学院任研究员，2020年任助理教授、博士生导师、特聘研究员。",
+    "website": "",
+    "lab": "生物大分子冷冻电镜实验室",
+    "field": "生物学",
+    "chinese_name": "周强博士",
+    "english_name": "Qiang Zhou, Ph. D."
+  },
+  {
+    "id": 105,
+    "name": "Ting Zhou,",
+    "title": "Professor",
+    "department": "School of Medicine",
+    "photo": "/images/faculty/ting-zhou.jpeg",
+    "researchAreas": [
+      "肿瘤免疫治疗正在处于瓶颈期",
+      "基于T细胞共抑制分子的免疫检查点抑制剂，以及细胞治疗，尽管展现了革命性的突破并将继续升级临床治疗，但其局限性依然显著",
+      "肿瘤免疫的新篇章在哪里？我们实验室沿着肿瘤免疫历史上成功和失败的事实，结合最新的免疫学知识框架，追本溯源，去理解这些成功和失败的底层逻辑是什么，它们又分别给我们带来什么启示",
+      "研究围绕以下两个方向展开："
+    ],
+    "publications": [
+      "Haichao Tang*, Zongfang Wei*, Bei Zheng, Yumeng Cai, Peihan Wu, Lulu Wu, Xiaohe Ma, Yanqin Chen, Si Su, Jinmin Xu, Yu Qiao, Ying Zhang, Juju Miao, Zijing Yu, Yaodong Zhao, Zhen Xia, Rongjing Zhou, Jian Liu, Jufeng Guo, Zhaoyuan Liu, Qi Xie, Florent Ginhoux, Luming Zhao, Xu Li, Bing Xia, Huanwen Wu, Yongdeng Zhang, Ting Zhou. Rescuing Dendritic Cell Interstitial Motility Sustains Antitumor Immunity. Nature, 2025, Accepted.",
+      "Xiangyun Yin*, Sophia Zhang*, Ju Hyun Lee*, Huiping Dong, George Mourgkos, Gordon Terwilliger, Aurora Kraus, Luiz Geraldo, Mathilde poulet, Suzanne Fischer, Ting Zhou, Farrah Shalima Mohammed, Jiangbing Zhou, Yongfu Wang, Seth Malloy, Nicolas Rohner, Lokesh Sharma, Irene Salinas, Anne Eichmann, Jean-Leon Thomas, W. Mark Saltzman, Anita Huttner, Caroline Zeiss, Aaron Ring, Akiko Iwasaki & Eric Song. Compartmentalized ocular lymphatic system mediates eye-brain immunity. Nature, 2024.",
+      "Ting Zhou*, William Damsky*, Orr-El Weizman*, Meaghan McGeary, Patricia Hartmann, Connor Rosen, Ruaidhri Jackson, Suzanne Fischer, Jun Wang, Miguel Sanmamed, Richard Flavell, Marcus Bosenberg, Aaron Ring. IL-18BP is a secreted immune checkpoint and barrier to IL-18 immunotherapy. Nature, 2020.",
+      "Abigail Jarret*, Ruaidhrí Jackson*†, Coco Duizer, Marc E. Healy, Jun Zhao, Joseph M. Rone, Piotr Bielecki, Esen Sefik, Manolis Roulis, Tyler Rice, Kisha N. Sivanathan, Ting Zhou, Angel Solis, Hanna Honcharova-Biletska, Karelia Vélez, Saskia Hartner, Jun Siong Low, Rihao Qu, Marcel de Zoete, Noah. Palm, Aaron M. Ring, Achim Weber, Andreas E. Moor, Yuval Kluger, Roni Nowarski† & Richard Flavell†. Enteric Nervous System-Derived IL-18 Orchestrates Mucosal Barrier Immunity. Cell, 2020."
+    ],
+    "email": "zhouting@westlake.edu.cn",
+    "bio": "周挺博士于2006年毕业于中国农业大学，2014年获得中科院生物物理所博士学位。随后在耶鲁大学开展博士后研究，起初在分子细胞与发育生物学系（2014–2016），后于2016年11月加入耶鲁大学医学院免疫学系，设计和改造细胞因子用于肿瘤免疫治疗。2021年6月加入西湖大学，建立独立实验室，开启从组织层面对免疫学和肿瘤免疫学核心问题的系统探索。",
+    "website": "https://zhouting.lab.westlake.edu.cn",
+    "lab": "肿瘤免疫与免疫治疗实验室",
+    "field": "生物学",
+    "chinese_name": "周挺博士",
+    "english_name": "Ting Zhou, Ph.D."
+  },
+  {
+    "id": 106,
+    "name": "Xiaoming ZHOU,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/xiaoming-zhou.png",
+    "researchAreas": [
+      "蛋白低复杂域功能与致病机理研究实验室"
+    ],
+    "publications": [
+      "Research contributions by Xiaoming ZHOU,",
+      "Publications in 生物学"
+    ],
+    "email": "zhouxiaoming@westlake.edu.cn",
+    "bio": "",
+    "website": "http://xiaoming.lab.westlake.edu.cn/",
+    "lab": "蛋白低复杂域功能与致病机理研究实验室",
+    "field": "生物学",
+    "chinese_name": "周晓明博士",
+    "english_name": "Xiaoming ZHOU, Ph.D."
+  },
+  {
+    "id": 107,
+    "name": "Pan ZHU,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/pan-zhu.png",
+    "researchAreas": [
+      "植物开花与适应性实验室"
+    ],
+    "publications": [
+      "Research contributions by Pan ZHU,",
+      "Publications in 生物学"
+    ],
+    "email": "zhupan@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "植物开花与适应性实验室",
+    "field": "生物学",
+    "chinese_name": "朱盼博士",
+    "english_name": "Pan ZHU, Ph.D."
+  },
+  {
+    "id": 108,
+    "name": "Ting Zhu,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/ting-zhu.png",
+    "researchAreas": [
+      "镜像分子生物学实验室"
+    ],
+    "publications": [
+      "Research contributions by Ting Zhu,",
+      "Publications in 生物学"
+    ],
+    "email": "tzhu@westlake.edu.cn",
+    "bio": "",
+    "website": "https://zhu.lab.westlake.edu.cn",
+    "lab": "镜像分子生物学实验室",
+    "field": "生物学",
+    "chinese_name": "朱听博士",
+    "english_name": "Ting Zhu, Ph.D."
+  },
+  {
+    "id": 109,
+    "name": "Yilong Zou,",
+    "title": "Professor",
+    "department": "School of Life Sciences",
+    "photo": "/images/faculty/yilong-zou.jpeg",
+    "researchAreas": [
+      "脂类是细胞最基本的组成成分，也是界定生命体与非生命体的最关键因素之一。人体类脂质的多样性令人叹为观止",
+      "1) 探索由脂类修饰引起的细胞死亡例如铁死亡通路的分子机制与病理学作用",
+      "铁死亡是一种由高度不饱和磷脂的过氧化修饰的过量聚集引起的细胞应激性死亡途径",
+      "其形态变化，死亡历程和分子机制均有别于常规的细胞凋亡等程序性死亡途径"
+    ],
+    "publications": [
+      "Wang Y*, Hu M*, Cao J*, Wang F, Han JR, Wu TW, Fan Y, Xie G, Yu J, Lian H, Cao Y, Naowarojna N, Wang X#, and Zou Y#. ACSL4 and polyunsaturated lipids support extravasation and colonization in metastasis.Cell 2024 Nov",
+      "Wang F*, Graham ET*, Naowarojna N*, Shi Z*, Wang Y, Xie G, Zhou L, Salmon W, Jia J-M, Wang X, Huang Y, Schreiber SL#, and Zou Y#. PALP: a rapid imaging technique for stratifying ferroptosis sensitivity in normal and tumor tissues in situ. Cell Chemical Biology 2021 Nov 18:S2451-9456(21)00478-",
+      "Commented by: Ritho and Dixon, Cell Chemical Biology 2022",
+      "Pan Z*, Naowarojna N*, Wang Y, Hu M, and Zou Y#. Neutrophil ferroptotic death promotes autoimmune pathogenesis. SCIENCE CHINA Life Sciences (Invited Commentary) 2021 Oct"
+    ],
+    "email": "zouyilong@westlake.edu.cn",
+    "bio": "邹贻龙(1987-), 湖北荆州人。2005-2009年就读于清华大学生命科学与技术系并获本科学位，随后于2016年获得美国纽约纪念斯隆凯特琳癌症中心 (Memorial Sloan Kettering Cancer Center) 癌症生物学博士学位，师从导师Dr. Joan Massagué。博士期间，邹博士曾开创利用Translating Ribosome Affinity Purification and Sequencing (TRAP-Seq) 技术研究已广泛转移的癌细胞的在体基因表达谱的先例。2016年至今，邹博士同时在波士顿博德研究所 (Broad Institute of M",
+    "website": "https://www.yilongzou-lab.com/",
+    "lab": "功能脂质组学与代谢调控实验室",
+    "field": "生物学",
+    "chinese_name": "邹贻龙博士",
+    "english_name": "Yilong Zou, Ph.D."
+  },
+  {
+    "id": 110,
+    "name": "Yu Zhao,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/yu-zhao.jpeg",
+    "researchAreas": [
+      "合成生物学与基因组学实验室"
+    ],
+    "publications": [
+      "Research contributions by Yu Zhao,",
+      "Publications in 材料科学与工程"
+    ],
+    "email": "zhaoyu09@westlake.edu.cn",
+    "bio": "",
+    "website": "",
+    "lab": "合成生物学与基因组学实验室",
+    "field": "材料科学与工程",
+    "chinese_name": "赵毓博士",
+    "english_name": "Yu Zhao, Ph.D."
+  },
+  {
+    "id": 111,
+    "name": "Xin Zhang,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/xin-zhang.jpeg",
+    "researchAreas": [
+      "生物聚集体实验室"
+    ],
+    "publications": [
+      "Research contributions by Xin Zhang,",
+      "Publications in 化学"
+    ],
+    "email": "zhangxin@westlake.edu.cn",
+    "bio": "",
+    "website": "https://xinzhang.lab.westlake.edu.cn",
+    "lab": "生物聚集体实验室",
+    "field": "化学",
+    "chinese_name": "张鑫博士",
+    "english_name": "Xin Zhang, Ph.D."
+  },
+  {
+    "id": 112,
+    "name": "Yue Zhang,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/yue-zhang.png",
+    "researchAreas": [
+      "感染与免疫调节实验室"
+    ],
+    "publications": [
+      "Research contributions by Yue Zhang,",
+      "Publications in 材料科学与工程"
+    ],
+    "email": "zhangyue59@westlake.edu.cn",
+    "bio": "",
+    "website": "https://yz.lab.westlake.edu.cn/",
+    "lab": "感染与免疫调节实验室",
+    "field": "材料科学与工程",
+    "chinese_name": "张越博士",
+    "english_name": "Yue Zhang, Ph.D."
+  },
+  {
+    "id": 113,
+    "name": "Kechun Zhang,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/kechun-zhang.jpeg",
+    "researchAreas": [
+      "现代社会面临紧迫的人口，资源和环境压力",
+      "改变传统工业制造模式，走绿色环保的新质生产力路线，是生物制造改变生产方式的一个核心应用场景",
+      "团队以原创技术为基础，以产业落地为目标，聚焦于利用合成生物学实现粮食安全、生物降解材料及可持续农业的发展",
+      "比如团队与牧原集团进行深度合作，大力发展低蛋白日粮技术，解决大豆进口粮食安全问题"
+    ],
+    "publications": [
+      "Nie, M., Wang, J., Chen, Z., Cao, C., Zhang, K. Systematic engineering enables efficient biosynthesis of L-phenylalanine in E. coli from inexpensive aromatic precursors. Microb. Cell Fact. 2024 Jan 5;23(1):12.",
+      "Nie, M., Wang, J., Zhang, K. A novel strategy for L-arginine production in engineered Escherichia coli. Microb. Cell Fact. 2023 Jul 26;22(1):138.",
+      "Wang, J., & Zhang, K. (2015). Production of mesaconate in Escherichia coli by engineered glutamate mutase pathway. Metab. Eng. 30, 190-196.",
+      "Xiong, M.; Schneiderman, D.K.; Bates, F.S.; Hillmyer, M. A*.; Zhang, K*. Scalable production of mechanically tunable block polymers from sugar. Proc. Natl. Acad. Sci. USA 2014 111(23):8357-62."
+    ],
+    "email": "zhangkechun@westlake.edu.cn",
+    "bio": "张科春，1978年生，广西博白人。2001年获得中国科技大学高分子科学与工程学士学位。2007年获得加州理工学院化学博士学位。2007-2010年在加州大学洛杉矶分校化学工程和分子生物工程系进行博士后研究。2010年被明尼苏达大学化学工程系聘为助理教授，2016年晋升为化学工程终身教授。2019年全职加入西湖大学创建生物制造和新材料实验室。2023年起出任河南省实验室牧原实验室主任。",
+    "website": "",
+    "lab": "生物制造和新材料实验室",
+    "field": "材料科学与工程",
+    "chinese_name": "张科春博士",
+    "english_name": "Kechun Zhang, Ph.D."
+  },
+  {
+    "id": 114,
+    "name": "Anping Zeng,",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/anping-zeng.jpeg",
+    "researchAreas": [
+      "注重多学科交叉，基础研究和工程研究紧密结合，实现了从0到1及从1到100的原始创新和工业应用",
+      "例如，在国际上率先将系统生物学及基于蛋白质结构的合成生物学应用于工业生物过程研究，尤其在二元醇及氨基酸生物合成领域，从基础研究到生化工程及工艺过程开发进行了系统的创新性工作，成果实现工业应用",
+      "代表性工作包括对1,3-丙二醇这一重要工业生物过程的从代谢途径的定量分析、设计、调控到生物反应器与产品分离过程的系统性研究，开发了原创的工艺过程，为这一生物过程的工业化奠定了基础，最新研究还开发出从一碳化合物 (CO2，甲醇)合成1,3-丙二醇的全新生物合成途径，被公认为这一领域国际上最具影响力的学者",
+      "在电生物合成技术方面，曾安平团队开发出新颖的All-in-One电极及相应电生物反应器，将其成功应用于脂肪酸合成、1,3-丙二醇与有机酸酯联产的全新生物合成工艺，相关工艺技术正在实施产业化应用开发"
+    ],
+    "publications": [
+      "Research contributions by Anping Zeng,",
+      "Publications in 材料科学与工程"
+    ],
+    "email": "zenganping@westlake.edu.cn",
+    "bio": "",
+    "website": "https://synbio-zeng.lab.westlake.edu.cn/",
+    "lab": "合成生物学及生物工程实验室",
+    "field": "材料科学与工程",
+    "chinese_name": "曾安平博士",
+    "english_name": "Anping Zeng, Ph.D."
+  },
+  {
+    "id": 115,
+    "name": "Jianyang Zeng, Ph. D.",
+    "title": "Professor",
+    "department": "School of Engineering",
+    "photo": "/images/faculty/jianyang-zeng-ph.-d..jpeg",
+    "researchAreas": [
+      "80余篇，其中通讯作者论文包括 Nature Machine Intelligence、Nature Communications、 Nature Computational Science、PNAS、Cell Systems、Nucleic Acids Research等，合作作者论文包括Nature等",
+      "成果获得“科学探索奖”、ESI高引论文、“吴文俊人工智能自然科学”三等奖、“中国生物信息学十大进展”、“中国生物信息学十大算法和工具”、世界人工智能大会青年优秀论文、国际会议ICIBM 2019最佳论文等荣誉",
+      "担任国际期刊IEEE/ACM Transactions on Computational Biology and Bioinformatics的编委、计算生物学领域的国际顶级会议ISMB、RECOMB程序委员会委员、Cell Systems的Advisory Board成员",
+      "课题组目前科研方向围绕AI for Life Sciences展开，包括高通量实验方法开发、多组学测序方法开发、基于生物大数据的人工智能/机器学习模型开发、AI驱动的新型治疗方法开发和生物学知识发现等"
+    ],
+    "publications": [
+      "Research contributions by Jianyang Zeng, Ph. D.",
+      "Publications in 计算机科学与技术"
+    ],
+    "email": "zengjy@westlake.edu.cn",
+    "bio": "",
+    "website": "https://aicb.lab.westlake.edu.cn/",
+    "lab": "人工智能与计算生物学实验室",
+    "field": "计算机科学与技术",
+    "chinese_name": "曾坚阳博士",
+    "english_name": "Jianyang Zeng, Ph. D."
+  }
+]
