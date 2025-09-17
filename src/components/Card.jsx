@@ -1,4 +1,5 @@
 import './Card.css';
+import { getImagePath } from '../utils/paths';
 
 export default function Card({ faculty, onSelect, disabled = false, isSelected = false }) {
   const handleButtonClick = () => {
@@ -11,10 +12,10 @@ export default function Card({ faculty, onSelect, disabled = false, isSelected =
     <div className={`card ${disabled ? 'disabled' : ''} ${isSelected ? 'selected' : ''}`}>
       <div className="card-photo">
         <img
-          src={faculty.photo}
+          src={getImagePath(faculty.photo)}
           alt={faculty.name}
           onError={(e) => {
-            e.target.src = '/images/placeholder-avatar.jpg';
+            e.target.src = getImagePath('/images/placeholder-avatar.jpg');
           }}
         />
       </div>

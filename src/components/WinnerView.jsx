@@ -1,5 +1,6 @@
 import Card from './Card';
 import './WinnerView.css';
+import { getImagePath } from '../utils/paths';
 
 export default function WinnerView({ winner, battleHistory, rankings, onRestart }) {
   return (
@@ -33,7 +34,7 @@ export default function WinnerView({ winner, battleHistory, rankings, onRestart 
                 <div key={faculty.id} className="ranking-item">
                   <div className="rank-badge">{index + 1}</div>
                   <div className="faculty-mini">
-                    <img src={faculty.photo} alt={faculty.name} />
+                    <img src={getImagePath(faculty.photo)} alt={faculty.name} />
                     <div>
                       <div className="faculty-name">{faculty.name}</div>
                       <div className="faculty-dept">{faculty.department}</div>
@@ -53,7 +54,7 @@ export default function WinnerView({ winner, battleHistory, rankings, onRestart 
                 <div key={faculty.id} className="ranking-item">
                   <div className="rank-badge">{index + 1}</div>
                   <div className="faculty-mini">
-                    <img src={faculty.photo} alt={faculty.name} />
+                    <img src={getImagePath(faculty.photo)} alt={faculty.name} />
                     <div>
                       <div className="faculty-name">{faculty.name}</div>
                       <div className="faculty-dept">{faculty.department}</div>
@@ -73,7 +74,7 @@ export default function WinnerView({ winner, battleHistory, rankings, onRestart 
                 <div key={faculty.id} className="ranking-item">
                   <div className="rank-badge">{index + 1}</div>
                   <div className="faculty-mini">
-                    <img src={faculty.photo} alt={faculty.name} />
+                    <img src={getImagePath(faculty.photo)} alt={faculty.name} />
                     <div>
                       <div className="faculty-name">{faculty.name}</div>
                       <div className="faculty-dept">{faculty.department}</div>
